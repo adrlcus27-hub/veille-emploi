@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-13",
+    "count": 1,
+    "offres": [
+      {
+        "id": "9742077",
+        "intitule": "Ingénieur commercial / Ingénieure commerciale (H/F)",
+        "description": "LES MISSIONS :\n        \nRejoindre notre équipe, cest intégrer une structure où chaque commercial joue un rôle clé dans notre croissance. En tant que Commercial B2B Grand Compte, vous serez responsable de piloter des cycles de vente longs (9 à 12 mois) auprès de décideurs stratégiques : DSI, DPO, directeurs métiers ou encore responsables conformité.\n\nVoici ce qui vous attend au quotidien :\n\n * Piloter des cycles de vente complexes, de la prospection à la signature, en passant par la réponse aux appels doffres et la négociation de contrats.\n * Collaborer étroitement avec nos équipes avant-vente et chefs de projet pour construire des propositions adaptées aux besoins spécifiques de vos clients.\n * Représenter lentreprise lors dévénements (conférences, webinars, autres évènements) pour renforcer votre réseau et votre relation client.\n * Travailler en étroite collaboration avec le marketing pour transformer les leads en opportunités concrètes.\n        \n        \nLE PROFIL RECHERCHÉ :\n        \nNous recherchons un(e) commercial(e) B2B expérimenté(e), capable de naviguer avec aisance dans des environnements complexes et de convaincre des décideurs exigeants.\n\nVoici ce qui fera la différence :\n\nExpérience et compétences techniques\n\n * Une expertise métier reconnue dans les domaines de la GRC, de la data ou de la finance, avec une capacité à comprendre et anticiper les enjeux de vos clients.\n\n * Une expérience avérée dans la gestion de cycles de vente longs (9 à 12 mois), idéalement dans un environnement B2B avec des grands comptes.\n * Une maîtrise des outils CRM et une rigueur exemplaire dans la gestion de vos opportunités, notes et reporting.\n * Un anglais fluent, indispensable pour échanger avec nos clients internationaux.\n\nQualités humaines et soft skills\n\n * Un tempérament chasseur, allié à une méthodologie structurée pour identifier et convertir des opportunités.\n * Une empathie naturelle et une capacité à vous adapter rapidement aux évolutions de vos clients (réorganisations, rachats, etc.).\n * Une excellence relationnelle, à lécrit comme à loral, pour synthétiser et restituer des informations complexes avec clarté.\n * Une appétence pour le travail déquipe, avec une capacité à collaborer avec lavant-vente, le marketing et les autres services internes.\n        \n        \nLES AVANTAGES :\n        \nChez nous, vous ne serez pas un commercial parmi dautres. Vous intégrerez une équipe soudée, où chaque membre est acteur de la croissance du groupe.\n\nVoici ce que nous vous offrons :\n\n * Une rémunération motivante\n * Des avantages sociaux : tickets restaurant, RTT, et une enveloppe mensuelle pour le télétravail\n * Des outils performants : accès à des solutions dIA payantes, CRM et supports marketing pour vous accompagner au quotidien.\n * Rejoindre une équipe qui vise lexcellence, dans un marché porteur où vos compétences seront valorisées.\n\nSi vous êtes un(e) commercial(e) B2B passionné(e), rigoureux(se) et ambitieux(se), prêt(e) à relever des défis et à contribuer à la croissance dun groupe en pleine expansion, nous avons hâte de vous rencontrer.\n\nRejoignez-nous pour écrire la suite de notre histoire !\n        \nPOURQUOI POSTULER AVEC UPTOO ?\n1. +700 postes de commerciaux en quelques clics,\n2. Réponse sous 48h,\n3. RDV sous 7 jours,\nLe reste, c'est vous !\n\n    ",
+        "dateCreation": "2026-12-13T00:00:50.198Z",
+        "dateActualisation": "2026-12-13T00:00:50.198Z",
+        "lieuTravail": {
+          "libelle": "75 - Paris 1er Arrondissement",
+          "codePostal": "75001",
+          "commune": "75101"
+        },
+        "romeCode": "D1420",
+        "romeLibelle": "Cadre Technico-commercial / Cadre Technico-commerciale",
+        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale",
+        "entreprise": {
+          "nom": "UPTOO\n        "
+        },
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "natureContrat": "Contrat travail",
+        "experienceExige": "E",
+        "experienceLibelle": "Expérience exigée",
+        "salaire": {
+          "libelle": "Annuel de 70000.0 Euros à 80000.0 Euros"
+        },
+        "alternance": false,
+        "contact": {},
+        "nombrePostes": 1,
+        "origineOffre": {
+          "origine": "2",
+          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9742077",
+          "partenaires": [
+            {
+              "nom": "UPTOO",
+              "url": "https://uptoo.fr/emploi/postuler/50777/start?utm_source=poleemploi&utm_medium=affiliate&utm_campaign=plan-media",
+              "logo": "https://www.francetravail.fr/logos/img/partenaires/uptoo80.png"
+            }
+          ]
+        },
+        "contexteTravail": {},
+        "entrepriseAdaptee": false,
+        "employeurHandiEngage": false,
+        "_recherche": "Account Manager",
+        "_ville_recherchee": "Remote",
+        "_score": 3,
+        "_is_remote": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "count": 1,
     "offres": [
@@ -6418,537 +6471,6 @@
         "entrepriseAdaptee": false,
         "employeurHandiEngage": false,
         "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Remote",
-        "_score": 0,
-        "_is_remote": true
-      }
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "count": 10,
-    "offres": [
-      {
-        "id": "9290216",
-        "intitule": "CHARGÉ(E) DE CLIENTÈLE (F/H)",
-        "description": "Randstad vous ouvre toutes les portes de l'emploi. Chaque année, 330 000 collaborateurs (f/h) travaillent dans nos 60 000 entreprises clientes. Rejoignez-nous !\nVotre agence, Pôle d'expertise relation client, vous offre de nombreuses opportunités d'emploi et vous accompagne tout au long de votre carrière.\n\nRejoignez l'excellence au cœur du Luxe : Gestionnaire Relation Client (F/H)\n\nVous cherchez à intégrer une entreprise de renommée mondiale où l'exigence rencontre la convivialité ? Suite à un futur départ en retraite, nous ouvrons les portes d'une équipe sur Seclin pour un(e) nouveau talent prêt(e) à relever des défis passionnants.\n\nVotre futur environnement:\n\nIntégrez une équipe soudée d'une dizaine de collaborateurs passionnés. Ici, on ne se contente pas de gérer des dossiers : on accompagne les clients du secteur du Luxe avec réactivité et élégance.\n\nVos missions : Un quotidien stimulant\nVéritable pivot entre les clients et les services internes, vous assurez un suivi 360 :\n\nAmbassadeur de la marque : Vous gérez le premier contact avec les prospects et transformez les rapports de visite des commerciaux en opportunités concrètes.\n\nExpert de la relation Luxe : Vous assurez la gestion et le suivi des contrats clients (devis, commande de A à Z, facturation, relances, SAV) par mail, téléphone et visio\n\nSentinelle du portefeuille : En veille constante, vous analysez l'activité de vos comptes en collaboration étroite avec l'équipe commerciale.\n\nProblem Solver : Face aux imprévus, vous analysez, anticipez et déployez des plans d'action pour résoudre les litiges avec diplomatie.\n\nRémunération : Entre 30K€ et 32K€ annuel selon profil.\n\nBonus & Primes : Prime d'été, prime d'hiver (au prorata de présence) et prime sur objectifs pour récompenser votre investissement.\n\nÉquilibre vie pro/perso : Horaires de bureau stables (8h30 - 17h00).\n\nLe profil idéal:\n\nVous avez le goût du contact et une énergie communicative ?\n\nFormation/Expérience : Bac+2 (Gestion/Commerce) avec une expérience solide de 3 ans en service client.\n\nSoft Skills : Vous savez prendre du recul, gérer les priorités avec calme et possédez une excellente aisance téléphonique.\n\nCompétences : Maîtrise du Pack Office et un niveau d'anglais (A2/B1) permettant d'échanger par mail en toute fluidité.ce.\n\nContrat : CDI (2026-12-12)\n\nDiplôme demandé : BAC+2\n\nExpérience souhaitée de 3 année(s)\n\nSalaire Annuel : 30000 €",
-        "dateCreation": "2026-11-28T07:14:05.666Z",
-        "dateActualisation": "2026-11-28T07:14:05.666Z",
-        "lieuTravail": {
-          "libelle": "59 - Seclin",
-          "codePostal": "59113",
-          "commune": "59560"
-        },
-        "romeCode": "M1704",
-        "romeLibelle": "Responsable service clients",
-        "appellationlibelle": "Chargé / Chargée de clientèle e-commerce",
-        "entreprise": {
-          "nom": "RANDSTAD"
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {},
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "codeNAF": "78.20Z",
-        "secteurActivite": "78",
-        "secteurActiviteLibelle": "Activités des agences de travail temporaire",
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9290216",
-          "partenaires": [
-            {
-              "nom": "DISTRIJOB",
-              "url": "https://www.distrijob.fr/offre-emploi/ido/2800709.aspx?utm_source=pole-emploi&utm_medium=referral&utm_campaign=flux",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/distrijob80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Lille",
-        "_score": 2,
-        "_is_remote": false
-      },
-      {
-        "id": "9289388",
-        "intitule": "Directeur Développement Export (F/H)",
-        "description": "En tant que Directeur(rice) Développement Export, vous aurez les responsabilités suivantes :\n\n\n\n- Définir et mettre en œuvre des stratégies commerciales pour les marchés Export ;\n- Identifier et développer de nouvelles opportunités de marché et de partenariats stratégiques ;\n- Superviser et coordonner les équipes commerciales régionales pour atteindre les objectifs fixés ;\n- Analyser les performances des marchés et ajuster les plans d'action en conséquence ;\n- Gérer les relations avec les distributeurs et les partenaires locaux et régionaux ;\n- Assurer le respect des réglementations locales et des normes de qualité ;\n- Collaborer avec les départements internes pour optimiser les processus logistiques et de distribution ;\n- Représenter l'organisation lors d'événements et de salons professionnels internationaux.\n\nLocalité :\nParis\n\n\nDe formation supérieure, du type BAC +5, vous avez une expérience confirmée dans le management d'équipes commerciales dédiées au développement international des ventes.\n\nVotre parcours vous a permis de construire des stratégies de collaboration performante avec des réseaux de distributeurs locaux et régionaux.\n\nCes expériences vous ont aussi amené(e) à travailler sur le segment de l'OTC et ainsi de bien connaître le canal des pharmacies d'officine à l'international.\n\nVotre approche stratégique commerciale et marketing, vos talents de Manager et votre capacité d'engagement dans des stratégie de croissance forte vous permettront de pleinement relever ce challenge au sein d'un groupe aux multiples perspectives.\n\nContrat :\nCDI",
-        "dateCreation": "2026-11-28T07:12:29.959Z",
-        "dateActualisation": "2026-11-28T07:12:29.959Z",
-        "lieuTravail": {
-          "libelle": "75 - Paris",
-          "commune": "75056"
-        },
-        "romeCode": "C1206",
-        "romeLibelle": "Conseiller / Conseillère de clientèle bancaire",
-        "appellationlibelle": "Gestionnaire de clientèle bancaire",
-        "entreprise": {
-          "nom": "MICHAEL PAGE"
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {},
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "codeNAF": "78.10Z",
-        "secteurActivite": "78",
-        "secteurActiviteLibelle": "Activités des agences de placement de main-d'œuvre",
-        "trancheEffectifEtab": "20 à 49 salariés",
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9289388",
-          "partenaires": [
-            {
-              "nom": "JOBVITAE",
-              "url": "https://www.jobvitae.fr/offre-emploi/ido/5352984.aspx?utm_source=pole-emploi&utm_medium=referral&utm_campaign=flux",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/jobvitae80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Paris",
-        "_score": 1,
-        "_is_remote": false
-      },
-      {
-        "id": "9281983",
-        "intitule": "Ingénieur commercial / Ingénieure commerciale (H/F)",
-        "description": "LES MISSIONS :\n        \nEn alternant télétravail, coworking et déplacements terrain, vous prenez en charge le développement commercial de votre secteur, en autonomie.\n\nVos principales missions :\n\n * Prospecter activement et développer votre portefeuille grâce à votre réseau et à une approche ciblée ;\n\n * Gérer lensemble du cycle de vente : rendez-vous, négociation et contractualisation ;\n\n * Fidéliser et animer votre portefeuille en développant la satisfaction client et les opportunités dupsell/cross-sell ;\n\n * Accompagner vos clients dans leurs démarches et garantir la qualité des dossiers ;\n\n * Former et guider les partenaires dans la constitution de dossiers conformes ;\n\n * Identifier les difficultés, analyser les opportunités et formuler des propositions damélioration ;\n\n * Participer à lévolution des offres et au déploiement de nouvelles solutions sur votre territoire ;\n\n * Assurer un reporting régulier de votre activité et de vos échanges clients.\n        \n        \nLE PROFIL RECHERCHÉ :\n        \nVous êtes le profil idéal si :\n\n * Vous connaissez bien le secteur du bâtiment et son écosystème : installateurs, artisans, grands comptes, collectivités ou bailleurs sociaux ;\n\n * Vous êtes un(e) commercial(e) confirmé(e), doté(e) dun excellent relationnel et dun véritable tempérament de chasseur ;\n\n * Vous êtes reconnu(e) pour vos qualités de négociation, votre organisation, votre rigueur et votre sens du service client ;\n\n * Vous disposez dun ancrage local dans les Hauts-de-France et le Grand Est et dune bonne connaissance de son tissu économique ;\n\n * Vous maîtrisez, au moins partiellement, le dispositif CEE et les enjeux liés à la rénovation énergétique ;\n\n * Vous êtes à laise avec lanalyse de marché et la réalisation de benchmarks.\n        \n        \nLES AVANTAGES :\n        \nPourquoi nous rejoindre :\n\n * Rejoindre une filiale de La Poste, adossée à un grand groupe français ;\n\n * Participer à un marché en pleine transformation, au cœur des enjeux de transition énergétique ;\n\n * Bénéficier dun parcours dintégration et de réelles perspectives dévolution ;\n\n * Profiter dune organisation flexible : 2 jours de télétravail par semaine, coworking et déplacements terrain ;\n\n * Disposer dun véhicule de service et de tickets restaurant ;\n\n * Bénéficier dune rémunération attractive de 45 à 55 K fixe + variable selon profil et expérience ;\n\n * Donner du sens à votre activité en contribuant à des projets concrets et durables.\n        \nPOURQUOI POSTULER AVEC UPTOO ?\n1. +700 postes de commerciaux en quelques clics,\n2. Réponse sous 48h,\n3. RDV sous 7 jours,\nLe reste, c'est vous !\n\n    ",
-        "dateCreation": "2026-11-28T00:01:04.528Z",
-        "dateActualisation": "2026-11-28T00:01:04.528Z",
-        "lieuTravail": {
-          "libelle": "59 - Lille",
-          "codePostal": "59000",
-          "commune": "59350"
-        },
-        "romeCode": "D1420",
-        "romeLibelle": "Cadre Technico-commercial / Cadre Technico-commerciale",
-        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale",
-        "entreprise": {
-          "nom": "UPTOO\n        "
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 45000.0 Euros à 55000.0 Euros"
-        },
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9281983",
-          "partenaires": [
-            {
-              "nom": "UPTOO",
-              "url": "https://uptoo.fr/emploi/postuler/50395/start?utm_source=poleemploi&utm_medium=affiliate&utm_campaign=plan-media",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/uptoo80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
-        "_ville_recherchee": "Remote",
-        "_score": 1,
-        "_is_remote": true
-      },
-      {
-        "id": "9281975",
-        "intitule": "Ingénieur commercial / Ingénieure commerciale (H/F)",
-        "description": "LES MISSIONS :\n        \nEn alternant télétravail, coworking et déplacements terrain, vous prenez en charge le développement commercial de votre secteur, en autonomie.\n\nVos principales missions :\n\n * Prospecter activement et développer votre portefeuille grâce à votre réseau et à une approche ciblée ;\n\n * Gérer lensemble du cycle de vente : rendez-vous, négociation et contractualisation ;\n\n * Fidéliser et animer votre portefeuille en développant la satisfaction client et les opportunités dupsell/cross-sell ;\n\n * Accompagner vos clients dans leurs démarches et garantir la qualité des dossiers ;\n\n * Former et guider les partenaires dans la constitution de dossiers conformes ;\n\n * Identifier les difficultés, analyser les opportunités et formuler des propositions damélioration ;\n\n * Participer à lévolution des offres et au déploiement de nouvelles solutions sur votre territoire ;\n\n * Assurer un reporting régulier de votre activité et de vos échanges clients.\n        \n        \nLE PROFIL RECHERCHÉ :\n        \nVous êtes le profil idéal si :\n\n * Vous connaissez bien le secteur du bâtiment et son écosystème : installateurs, artisans, grands comptes, collectivités ou bailleurs sociaux ;\n\n * Vous êtes un(e) commercial(e) confirmé(e), doté(e) dun excellent relationnel et dun véritable tempérament de chasseur ;\n\n * Vous êtes reconnu(e) pour vos qualités de négociation, votre organisation, votre rigueur et votre sens du service client ;\n\n * Vous disposez dun ancrage local à Strasbourg et dune bonne connaissance de son tissu économique ;\n\n * Vous maîtrisez, au moins partiellement, le dispositif CEE et les enjeux liés à la rénovation énergétique ;\n\n * Vous êtes à laise avec lanalyse de marché et la réalisation de benchmarks.\n        \n        \nLES AVANTAGES :\n        \nPourquoi nous rejoindre :\n\n * Rejoindre une filiale de La Poste, adossée à un grand groupe français ;\n\n * Participer à un marché en pleine transformation, au cœur des enjeux de transition énergétique ;\n\n * Bénéficier dun parcours dintégration et de réelles perspectives dévolution ;\n\n * Profiter dune organisation flexible : 2 jours de télétravail par semaine, coworking et déplacements terrain ;\n\n * Disposer dun véhicule de service et de tickets restaurant ;\n\n * Bénéficier dune rémunération attractive de 45 à 55 K fixe + variable selon profil et expérience ;\n\n * Donner du sens à votre activité en contribuant à des projets concrets et durables.\n        \nPOURQUOI POSTULER AVEC UPTOO ?\n1. +700 postes de commerciaux en quelques clics,\n2. Réponse sous 48h,\n3. RDV sous 7 jours,\nLe reste, c'est vous !\n\n    ",
-        "dateCreation": "2026-11-28T00:01:01.452Z",
-        "dateActualisation": "2026-11-28T00:01:01.452Z",
-        "lieuTravail": {
-          "libelle": "67 - Strasbourg",
-          "codePostal": "67000",
-          "commune": "67482"
-        },
-        "romeCode": "D1420",
-        "romeLibelle": "Cadre Technico-commercial / Cadre Technico-commerciale",
-        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale",
-        "entreprise": {
-          "nom": "UPTOO\n        "
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 45000.0 Euros à 55000.0 Euros"
-        },
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9281975",
-          "partenaires": [
-            {
-              "nom": "UPTOO",
-              "url": "https://uptoo.fr/emploi/postuler/50396/start?utm_source=poleemploi&utm_medium=affiliate&utm_campaign=plan-media",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/uptoo80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
-        "_ville_recherchee": "Remote",
-        "_score": 1,
-        "_is_remote": true
-      },
-      {
-        "id": "9281970",
-        "intitule": "Ingénieur commercial / Ingénieure commerciale (H/F)",
-        "description": "LES MISSIONS :\n        \nEn alternant télétravail, coworking et déplacements terrain, vous prenez en charge le développement commercial de votre secteur, en autonomie.\n\nVos principales missions :\n\n * Prospecter activement et développer votre portefeuille grâce à votre réseau et à une approche ciblée ;\n\n * Gérer lensemble du cycle de vente : rendez-vous, négociation et contractualisation ;\n\n * Fidéliser et animer votre portefeuille en développant la satisfaction client et les opportunités dupsell/cross-sell ;\n\n * Accompagner vos clients dans leurs démarches et garantir la qualité des dossiers ;\n\n * Former et guider les partenaires dans la constitution de dossiers conformes ;\n\n * Identifier les difficultés, analyser les opportunités et formuler des propositions damélioration ;\n\n * Participer à lévolution des offres et au déploiement de nouvelles solutions sur votre territoire ;\n\n * Assurer un reporting régulier de votre activité et de vos échanges clients.\n        \n        \nLE PROFIL RECHERCHÉ :\n        \nVous êtes le profil idéal si :\n\n * Vous connaissez bien le secteur du bâtiment et son écosystème : installateurs, artisans, grands comptes, collectivités ou bailleurs sociaux ;\n\n * Vous êtes un(e) commercial(e) confirmé(e), doté(e) dun excellent relationnel et dun véritable tempérament de chasseur ;\n\n * Vous êtes reconnu(e) pour vos qualités de négociation, votre organisation, votre rigueur et votre sens du service client ;\n\n * Vous disposez dun ancrage local en AURA et dune bonne connaissance de son tissu économique ;\n\n * Vous maîtrisez, au moins partiellement, le dispositif CEE et les enjeux liés à la rénovation énergétique ;\n\n * Vous êtes à laise avec lanalyse de marché et la réalisation de benchmarks.\n        \n        \nLES AVANTAGES :\n        \nPourquoi nous rejoindre :\n\n * Rejoindre une filiale de La Poste, adossée à un grand groupe français ;\n\n * Participer à un marché en pleine transformation, au cœur des enjeux de transition énergétique ;\n\n * Bénéficier dun parcours dintégration et de réelles perspectives dévolution ;\n\n * Profiter dune organisation flexible : 2 jours de télétravail par semaine, coworking et déplacements terrain ;\n\n * Disposer dun véhicule de service et de tickets restaurant ;\n\n * Bénéficier dune rémunération attractive de 45 à 55 K fixe + variable selon profil et expérience ;\n\n * Donner du sens à votre activité en contribuant à des projets concrets et durables.\n        \nPOURQUOI POSTULER AVEC UPTOO ?\n1. +700 postes de commerciaux en quelques clics,\n2. Réponse sous 48h,\n3. RDV sous 7 jours,\nLe reste, c'est vous !\n\n    ",
-        "dateCreation": "2026-11-28T00:00:58.095Z",
-        "dateActualisation": "2026-11-28T00:00:58.095Z",
-        "lieuTravail": {
-          "libelle": "69 - Lyon 1er Arrondissement",
-          "codePostal": "69001",
-          "commune": "69381"
-        },
-        "romeCode": "D1420",
-        "romeLibelle": "Cadre Technico-commercial / Cadre Technico-commerciale",
-        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale",
-        "entreprise": {
-          "nom": "UPTOO\n        "
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 45000.0 Euros à 55000.0 Euros"
-        },
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9281970",
-          "partenaires": [
-            {
-              "nom": "UPTOO",
-              "url": "https://uptoo.fr/emploi/postuler/50394/start?utm_source=poleemploi&utm_medium=affiliate&utm_campaign=plan-media",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/uptoo80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
-        "_ville_recherchee": "Remote",
-        "_score": 1,
-        "_is_remote": true
-      },
-      {
-        "id": "216YYRQ",
-        "intitule": "Chargé.e de clientèle et de gestion d'atelier Barbour (H/F)",
-        "description": "Nous recherchons une personne polyvalente, organisée et dotée d'un excellent sens du relationnel pour rejoindre notre équipe et assurer l'accueil de notre clientèle ainsi que le bon fonctionnement quotidien de notre atelier de réparation et d'entretien de vestes Barbour.\n\nÀ la fois interlocuteur(trice) privilégié(e) des clients et véritable soutien dans l'organisation de l'atelier, vous jouerez un rôle essentiel dans le suivi des demandes, la gestion des réparations et la coordination des différentes activités.\n\nDes connaissances en couture sont les bienvenues.\n\nJours travaillés : mardi, vendredi et samedi",
-        "dateCreation": "2026-11-27T19:27:27.386Z",
-        "dateActualisation": "2026-11-27T19:27:27.765Z",
-        "lieuTravail": {
-          "libelle": "75 - PARIS",
-          "latitude": 48.857032,
-          "longitude": 2.320176,
-          "codePostal": "75007",
-          "commune": "75107"
-        },
-        "romeCode": "M1601",
-        "romeLibelle": "Chargé / Chargée d'accueil",
-        "appellationlibelle": "Chargé / Chargée d'accueil",
-        "entreprise": {
-          "nom": "JOCKEY CLUB",
-          "entrepriseAdaptee": false
-        },
-        "typeContrat": "CDD",
-        "typeContratLibelle": "CDD - 3 Mois",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois",
-        "competences": [
-          {
-            "code": "300361",
-            "libelle": "Accueillir, orienter, renseigner un public",
-            "exigence": "S"
-          },
-          {
-            "code": "300363",
-            "libelle": "Identifier, traiter une demande client",
-            "exigence": "S"
-          },
-          {
-            "code": "400557",
-            "libelle": "Gérer les appels téléphoniques entrants et sortants",
-            "exigence": "S"
-          },
-          {
-            "libelle": "Notions de couture ",
-            "exigence": "S"
-          }
-        ],
-        "salaire": {
-          "commentaire": "2100€ brut sur une base de 35h"
-        },
-        "dureeTravailLibelle": "Temps partiel - 21H/semaine\nTravail en journée...",
-        "dureeTravailLibelleConverti": "Temps partiel",
-        "alternance": false,
-        "contact": {},
-        "agence": {},
-        "nombrePostes": 1,
-        "qualificationCode": "6",
-        "qualificationLibelle": "Employé qualifié",
-        "codeNAF": "47.71Z",
-        "secteurActivite": "47",
-        "secteurActiviteLibelle": "Commerce de détail d'habillement en magasin spécialisé",
-        "qualitesProfessionnelles": [
-          {
-            "libelle": "Avoir le sens du service",
-            "description": "Capacité à identifier (voire anticiper) les besoins des usagers, clients (internes et externes) et à apporter une réponse adaptée afin de les satisfaire."
-          },
-          {
-            "libelle": "Etre à l'écoute, faire preuve d'empathie",
-            "description": "Capacité à écouter activement, réceptionner des informations et messages, faire preuve d'ouverture d'esprit et de diplomatie."
-          },
-          {
-            "libelle": "Organiser son travail selon les priorités et les objectifs",
-            "description": "Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser."
-          }
-        ],
-        "trancheEffectifEtab": "6 à 9 salariés",
-        "origineOffre": {
-          "origine": "1",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/216YYRQ"
-        },
-        "offresManqueCandidats": false,
-        "contexteTravail": {
-          "horaires": [
-            "Temps partiel - 21H/semaine\nTravail en journée",
-            " Travail le samedi"
-          ]
-        },
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Paris",
-        "_score": 1,
-        "_is_remote": false
-      },
-      {
-        "id": "9287678",
-        "intitule": "Assistant chargé d'affaires CVC H/F",
-        "description": "RESPONSABILITÉS : \n\nRattaché-e au Directeur d'agence, David, et en relation directe avec les Chefs d'équipe et différents interlocuteurs centrés autour du client, vous accompagnerez les Chargés d'affaires dans le développement du portefeuille de l'agence au titre des clients locaux.\n \nA ce titre, vous participerez à la commercialisation de nos prestations (notamment l'installation de systèmes de climatisation) ainsi qu'à la gestion des affaires, comprenant la partie commerciale, le pilotage ainsi que la coordination technique et financière des chantiers (principalement tertiaires, PMS et GMS).\n \nVous travaillerez en relation avec différents interlocuteurs internes et externes, et dans ce cadre vous veillerez à l'exécution des travaux en accord avec les documents de réalisation prévus et dans le respect des normes en vigueur.\n \nEnfin, vous participerez à l'animation des réunions avec le personnel d'exécution et représenterez l'entreprise en réunion de chantier.\n \nPoste à pourvoir en CDI - temps plein.\n\nPROFIL RECHERCHÉ : \n\nIssu-e d'une formation au minimum Bac+2 dans le domaine du génie climatique et thermique, vous avez une expérience réussie de 3 ans minimum sur un poste équivalent ou de Technicien bureau d'études souhaitant (souhaitant évoluer).\nCelle-ci vous a permis de valider notamment des aptitudes commerciales et des connaissances dans le type d'installations que nous proposons (détente directe, CVC & plomberie).\nPar ailleurs, vos compétences en gestion de projets et management de chantier sont reconnues. Vous maitrisez les outils informatiques.\n \nEsprit d'équipe, réactivité, sens de l'organisation et des responsabilités sont vos atouts principaux pour mener à bien vos dossiers et missions.\n \nVous souhaitez participer au développement d'Anvolia et vous investir durablement au sein d'une équipe à taille humaine ? Rejoignez-nous ! \nDynamisme, proximité, esprit familial et convivial... sont des valeurs qui nous représentent.\nChez Anvolia, bénéficiez de plusieurs avantages :\n-          Un salaire adapté à votre expérience et une prime de participation\n-          Une prime de congés payés et des jours de RTT\n-          Une mutuelle attractive (avec participation employeur à hauteur de 70%)\n-          Une carte tickets restaurant SWILE (avec participation employeur à hauteur de 60%)\n-          Une prime de parrainage possible\n-          Des avantages et services via Action logement (aides et prêts)\n-          Un organisme de formation interne (Anvoli'academy)\n-          Un parcours d'intégration sur mesure\n-          Un compte avantages HelloCSE (réductions sur les places de cinéma, parcs, sorties...)\n-          Des évolutions professionnelles internes possibles\n\nAlors, prêt-e à postuler ?",
-        "dateCreation": "2026-11-28T03:31:56.125Z",
-        "dateActualisation": "2026-11-28T03:31:56.125Z",
-        "lieuTravail": {
-          "libelle": "44 - Chapelle-sur-Erdre",
-          "codePostal": "44240",
-          "commune": "44035"
-        },
-        "romeCode": "F1135",
-        "romeLibelle": "Chargé / Chargée d'affaires BTP",
-        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale BTP",
-        "entreprise": {
-          "nom": "Anvolia 44"
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {},
-        "dureeTravailLibelle": "35H/semaine\nTravail en journée",
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "qualificationCode": "6",
-        "qualificationLibelle": "Employé qualifié",
-        "codeNAF": "43.22B",
-        "secteurActivite": "43",
-        "secteurActiviteLibelle": "Travaux d'installation d'équipements thermiques et de climatisation",
-        "trancheEffectifEtab": "20 à 49 salariés",
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9287678",
-          "partenaires": [
-            {
-              "nom": "BEETWEEN",
-              "url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/5pgssamhqd8/assistant-charge-d-affaires-cvc-h-f",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/beetween80.png"
-            }
-          ]
-        },
-        "contexteTravail": {
-          "horaires": [
-            "35H/semaine\nTravail en journée"
-          ]
-        },
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
-        "_ville_recherchee": "Nantes",
-        "_score": 0,
-        "_is_remote": false
-      },
-      {
-        "id": "9282192",
-        "intitule": "Conseiller commercial sociétés / Vendeur B2B - H/F",
-        "description": "Vous êtes passionné.e par l'automobile et la vente ? Rejoignez la société DRS, concessionnaire officiel Toyota, et transformez votre passion en succès professionnel. Vous serez au cœur de l'expérience client, de l'accueil jusqu'à la livraison du véhicule.\n\nEn rejoignant notre concession, vous bénéficiez de conditions attractives pour travailler dans un environnement dynamique et motivant :\n\n* CDI 39h : du lundi au vendredi ;\n* Rémunération motivante : fixe + commissions ;\n* Tickets restaurant 9 €, participation et mutuelle d'entreprise ;\n* Véhicule et téléphone de fonction ;\n* Avantages CSE.\n\nEn tant que Conseiller/ère commercial/e sociétés, vos principales missions :\n\n* Prospecter les professionnels sur le terrain et par téléphone ;\n* Réaliser les objectifs mensuels par le développement et le suivi de la vente de véhicules, produits de financements et services aux sociétés ;\n* Présenter les véhicules professionnels lors d'évènements externes ;\n* Conseiller sur la fiscalité/adaptation de l'offre commercial au profil fiscal du client professionnel ;\n* Répondre aux appels d'offre émanant des entreprises et administrations ;\n* Elaborer les dossiers de financement et d'optimisation fiscale.\n\nNous recherchons une personne :\n\n* Expérimentée sur un poste similaire, avec sens du commerce et du service client ;\n* Orientée résultats et motivée par le challenge ;\n* Organisée, rigoureuse et capable d'entretenir des relations durables avec ses clients.\n\nVous souhaitez booster votre carrière dans la vente automobile et rejoindre une équipe dynamique ? Postulez dès maintenant et faites la différence pour vos clients !\n\n Poste ouvert aux personnes bénéficiant d'une RQTH.",
-        "dateCreation": "2026-11-28T03:02:03.054Z",
-        "dateActualisation": "2026-11-28T03:02:03.054Z",
-        "lieuTravail": {
-          "libelle": "69 - Villefranche-sur-Saône",
-          "codePostal": "69400",
-          "commune": "69264"
-        },
-        "romeCode": "D1416",
-        "romeLibelle": "Commercial / Commerciale auprès d'une clientèle d'entreprises",
-        "appellationlibelle": "Commercial(e) auprès d'une clientèle d'entreprises",
-        "entreprise": {
-          "nom": "Groupe Degenève"
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {},
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9282192",
-          "partenaires": [
-            {
-              "nom": "SKELLO",
-              "url": "https://groupedegeneve.factorial.fr/apply/conseiller-commercial-societes-vendeur-b2b-h-f-336184?utm_source=francetravail.fr",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/skello80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Commercial B2B",
-        "_ville_recherchee": "Lyon",
-        "_score": 0,
-        "_is_remote": false
-      },
-      {
-        "id": "9282075",
-        "intitule": " Responsable de portefeuille clients en cabinet d'expertise comptable - Lyon - H/F ",
-        "description": "Qui sommes nous :\n\"Libre d'entreprendre\". C'est le modjo, qui anime nos 500 Membr, et c'est aussi la raison qui a poussé nos 25 000 clients à nous choisir pour entreprendre.\nPrésent dans les 10 plus grandes villes de France, Numbr est un réseau de cabinet d'expertise comptable qui casse les codes de la compta, qui démystifie la création d'entreprise et rend la fiscalité sexy. Et oui, pour y parvenir, il nous faut du beau monde, des idées et une capacité d'exécution aux petits oignons.\nChez Numbr, on aime quand ça bouge, quand c'est singulier, quand ça invente. Nous avons la conviction que la techno est le meilleur ami du comptable et de l'entrepreneur, même si pour la musique, on a encore des doutes.\nTu as l'âme d'un entrepreneur, tu veux utiliser les meilleurs outils, tu as le goût du challenge et du travail bien fait, alors si en plus tu trouves que nos RH ont de l'humour, go postuler !\nLes missions :\nUn poste varié avec plusieurs casquettes :\n1. Missions techniques :\nTu pourras profiter des outils mis à disposition ! La saisie est totalement automatisée\nL'enjeu du poste n'est pas la production comptable, tu auras le rôle de superviser et de travailler avec ton binôme qui réaliseras la production comptable de tes dossiers (TVA, liasses fiscales, bilan comptables,.). En fonction de ton expérience, tu pourras encadrer l'équipe de production.\nTu es garant(e) du respect des délais et de la qualité du travail rendu aux clients.\n2. Missions Conseil & Relation client :\nTu seras en charge de ton portefeuille clients, tu les accompagnes tout au long de l'année dans leur développement et sur leurs questions courantes comptables, fiscales et juridiques. En fin d'année, tu les conseilles au moment du rendez-vous bilan en autonomie.\nÉtablissant un véritable lien de confiance avec tes clients, tu entretiens une communication régulière avec eux afin de les informer de l'avancée de leur dossier, anticiper leurs besoins et garantir leur satisfaction.\nTu participes activement au bouche à oreille et ainsi qu'au développement du cabinet.\n3. Missions Transverses :\nChez Numbr, on croit au potentiel de chacun et à la prise d'initiative, si tu souhaites développer ou mettre à profit d'autres de tes compétences, tu seras encouragée(e) !\nTu aimes transmettre ? Deviens formateur auprès des nouvelles recrues !\nTu aimes organiser des évènements ? Organise le prochain évènement avec nos clients !\nIl y a pleins d'occasions de diversifier ses missions chez Numbr !\nAlors quelles seront les tiennes ?\nPourquoi nous rejoindre ?\nUn package additionnel, en plus de ton salaire fixe, pouvant aller jusqu'à 4000 € :\n10 € en carte Ticket restaurant, avec la carte Swile\nDes primes allant de 2 000 à 4 000 €\nLa prise en charge à hauteur de 50% de ton abonnement si tu viens au bureau en transports en commun, ou le bénéfice du forfait mobilité durable si tu viens en vélo ou en trottinette au bureau,\nUne mutuelle,\nUn comité d'entreprise pour avoir pleins de réductions et de bons plans,\nUn cadre de travail bienveillant et innovant :\nLe dynamisme et la bonne humeur d'un cabinet à taille humaine : tu rejoindras une équipe composée d'une vingtaine de personnes,\nUne culture d'entreprise qui favorise le bien être des équipes : tu seras régulièrement sondé(e) car ton avis compte !\nDes outils innovant : chez nous la compta est digitalisée avec l'outil Tiime !\nDes parcours de formation entièrement conçus par des experts métiers\nUn cadre de travail pour favoriser ton équilibre vie Pro - vie Perso :\nCongés supplémentaires\nPlusieurs jours de Télétravail\nHoraires Flexible\nDe beaux locaux à proximité du métro CORDELIERS,\nProfil recherché :\nDe formation comptable, tu disposes d'au moins deux ans d'expérience en cabinet d'expertise comptable.\nTu es attiré(e) par les challenges et les nouvelles technologies\nTu es ouvert(e) d'esprit, optimiste, organisé(e) avec une bonne capacité d'écoute\nTu as un bon esprit critique et souhaites t'épanouir dans un environnement en mutation et développement,\nTu recherches une nouvelle approche de la comptabilité et souhaites participer à la digitalisation du métier de comptable. ",
-        "dateCreation": "2026-11-28T01:00:49.836Z",
-        "dateActualisation": "2026-11-28T01:00:49.836Z",
-        "lieuTravail": {
-          "libelle": "69 - Lyon 2e Arrondissement",
-          "codePostal": "69002",
-          "commune": "69382"
-        },
-        "romeCode": "M1211",
-        "romeLibelle": "Expert-comptable / Experte-comptable",
-        "appellationlibelle": "Collaborateur / Collaboratrice d'expertise comptable",
-        "entreprise": {
-          "nom": " Numbr "
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Mensuel de 1.0 Euros"
-        },
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9282075",
-          "partenaires": [
-            {
-              "nom": "HAPPYCAB",
-              "url": "https://happycab.fr/entreprise/numbr/offre-emploi/responsable-de-portefeuille-clients-en-cabinet-d-expertise-comptable-lyon-h-f?source=franceTravail",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/happycab80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Remote",
-        "_score": 0,
-        "_is_remote": true
-      },
-      {
-        "id": "9281976",
-        "intitule": "Ingénieur commercial / Ingénieure commerciale (H/F)",
-        "description": "LES MISSIONS :\n        \nEn tant qu'unique référent commercial sur cette Business Unit, et rattaché au Directeur Commercial, vous prenez en main le développement de l'activité sur le marché français en toute autonomie :\n\n * Prospection active et conquête : définir et déployer votre propre stratégie de prospection pour ouvrir de nouveaux comptes auprès des collectivités territoriales et établissements publics.\n * Pilotage des cycles de vente complexes : qualifier les enjeux organisationnels des décideurs (DG, DSI, Services Généraux, Achats), concevoir des propositions de valeur sur mesure avec nos équipes techniques et projets, mener les démonstrations et répondre aux consultations et appels d'offres.\n * Développement du portefeuille existant : valoriser un parc de 150 clients historiques via de la vente additionnelle (extensions fonctionnelles, nouveaux sites, montée en gamme) et animer un club utilisateurs, tout en vous appuyant sur notre pôle ADV, qui gère les renouvellements.\n * Contribution à la stratégie produit : accompagner le lancement de la nouvelle génération de notre solution (dont un nouveau module dédié aux flottes électriques), participer à la politique tarifaire et piloter votre pipeline en autonomie.\n        \n        \nLE PROFIL RECHERCHÉ :\n        \nVous justifiez au minimum de 5 ans d'expérience dans la vente de solutions logicielles B2B complexes (progiciels métiers, ERP, etc.), idéalement chez un éditeur ou un intégrateur.\n\n * Vous maîtrisez les cycles de vente longs et multi-interlocuteurs propres au secteur public (80 % de notre clientèle), incluant les processus de décision des collectivités, les centrales de marché et les contraintes réglementaires.\n * Vous êtes un chasseur autonome, capable de définir votre propre stratégie de prospection par téléphone, LinkedIn et séquences de mails, sans dépendre des leads entrants.\n * Vous savez traduire des enjeux métiers complexes en spécifications techniques réalisables et piloter des dossiers d'appels d'offres.\n * Rigoureux et structuré, vous alliez autonomie, force de proposition et fort esprit d'équipe pour collaborer étroitement avec nos pôles techniques, projets et support.\n        \n        \nLES AVANTAGES :\n        \n* Un package attractif et déplafonné : fixe de 44 000  à 50 000  brut/an, complété par un variable déplafonné sur le new business et l'upsell permettant d'atteindre un package de 60 000  dès la première année, et 75 000 + à terme.\n   Autres avantages : Mutuelle et prévoyance ALAN (garanties élevées prises en charge à 75%), RTT, titres-restaurant (8  / jour), un jour de télétravail par semaine (après 6 mois)\n   Statut : Cadre forfait 216 jours\n * Un accompagnement sur mesure : onboarding personnalisé avec un accompagnement par le directeur commercial, et des journées en immersion auprès des équipes projets, techniques et support (ramp-up de 3 à 6 mois) pour vous permettre de monter en puissance dans les meilleures conditions.\n * Vous participerez au lancement dune nouvelle génération du logiciel, au sein d'une PME à taille humaine avec des circuits de décision courts, portée par un fort esprit déquipe au quotidien.\n * Vous aurez la liberté de créer votre propre stratégie de développement commercial, tout en contribuant directement à la stratégie produit et tarifaire.\n        \nPOURQUOI POSTULER AVEC UPTOO ?\n1. +700 postes de commerciaux en quelques clics,\n2. Réponse sous 48h,\n3. RDV sous 7 jours,\nLe reste, c'est vous !\n\n    ",
-        "dateCreation": "2026-11-28T00:01:01.482Z",
-        "dateActualisation": "2026-11-28T00:01:01.482Z",
-        "lieuTravail": {
-          "libelle": "69 - Lyon 1er Arrondissement",
-          "codePostal": "69001",
-          "commune": "69381"
-        },
-        "romeCode": "D1420",
-        "romeLibelle": "Cadre Technico-commercial / Cadre Technico-commerciale",
-        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale",
-        "entreprise": {
-          "nom": "UPTOO\n        "
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 60000.0 Euros à 80000.0 Euros"
-        },
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9281976",
-          "partenaires": [
-            {
-              "nom": "UPTOO",
-              "url": "https://uptoo.fr/emploi/postuler/50907/start?utm_source=poleemploi&utm_medium=affiliate&utm_campaign=plan-media",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/uptoo80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
         "_ville_recherchee": "Remote",
         "_score": 0,
         "_is_remote": true
