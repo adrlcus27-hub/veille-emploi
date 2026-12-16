@@ -1,6 +1,590 @@
 [
   {
     "date": "2026-12-16",
+    "count": 8,
+    "offres": [
+      {
+        "id": "217RXPW",
+        "intitule": "Chargé des opérations bancaires (H/F)",
+        "description": "Dans le cadre de notre développement, nous recherchons un(e) Chargé(e) d'opérations bancaires  afin de  renforcer nos équipes opérationnelles en charge des flux financiers, des moyens de paiement, des opérations cartes et des opérations de change. \nLe candidat retenu interviendra sur le pilotage, le contrôle et le suivi des opérations bancaires quotidiennes, avec une attention particulière portée à la qualité d'exécution, à la maîtrise des risques opérationnels, à la conformité des opérations et à l'optimisation des processus internes. \nLe poste requiert une solide expertise des opérations bancaires et des mécanismes de paiement, une forte rigueur opérationnelle ainsi qu'une excellente capacité d'analyse et de coordination dans un environnement financier \nexigeant et en forte évolution. \nNous recherchons un profil H/F autonome, structuré et proactif, capable de gérer des sujets complexes, de coordonner \ndes partenaires et prestataires externes, et de contribuer activement à l'amélioration continue des outils, des \nprocédures et des parcours opérationnels. \nLe candidat devra également être en mesure d'interagir efficacement en anglais avec des partenaires, prestataires \net acteurs internationaux dans le cadre du suivi opérationnel et des projets transverses. \nCe poste s'adresse à un profil expérimenté souhaitant évoluer dans un environnement fintech dynamique, avec une \nforte exposition aux sujets stratégiques, opérationnels et organisationnels. \n\nMissions principales \n- Superviser et contrôler les opérations de compte, de paiement, de cartes et de devises, en garantissant leur bonne exécution dans le respect des procédures internes et des exigences réglementaires.  \n- Piloter les opérations de rapprochement, analyser les écarts et incidents opérationnels, coordonner leur résolution et contribuer à la réduction des risques opérationnels et financiers.  \n- Assurer le suivi et la coordination des partenaires de paiement, de change, cartes et prestataires techniques, avec un pilotage des SLA, des incidents et des escalades opérationnelles.  \n- Produire les reportings opérationnels et assurer une veille sur les évolutions réglementaires et les pratiques de marché afin d'anticiper les impacts opérationnels et organisationnels.  \n- Contribuer activement à l'amélioration continue des procédures, des outils et des processus back-office afin d'optimiser l'efficacité opérationnelle et la qualité de service.  \n- Participer aux projets stratégiques et transverses en apportant une expertise métier de type Business Analyst : \nanalyse des besoins, formalisation des processus et contribution aux évolutions des outils et parcours \nopérationnels. \nQualifications et compétences: \n- Expérience confirmée en back-office bancaire, opérations de paiement, cartes, opérations de change et \ngestion des flux financiers au sein d'une banque, d'un établissement de paiement, d'une fintech ou d'une \ninstitution financière.  \n- Solide compréhension des opérations de compte, des moyens de paiement, des opérations en devises ainsi \nque des enjeux réglementaires et opérationnels associés.  \n- Maîtrise des outils bureautiques, des systèmes de traitement des opérations financières et des plateformes \nde suivi opérationnel et de reporting.  \n- Excellentes capacités d'analyse, de résolution de problèmes et de pilotage opérationnel, avec une forte \nattention portée à la qualité, aux risques et à l'amélioration continue des processus.  \n- Capacité à coordonner des partenaires externes et à interagir avec différents interlocuteurs internes et \nexternes dans un environnement exigeant et international.  \n- Bon niveau d'anglais professionnel, à l'écrit comme à l'oral, permettant d'échanger efficacement avec \nles partenaires, prestataires et acteurs internationaux.",
+        "dateCreation": "2026-12-16T10:26:20.690Z",
+        "dateActualisation": "2026-12-16T12:17:41.343Z",
+        "lieuTravail": {
+          "libelle": "75 - PARIS",
+          "latitude": 48.86363,
+          "longitude": 2.27642,
+          "codePostal": "75016",
+          "commune": "75116"
+        },
+        "romeCode": "C1206",
+        "romeLibelle": "Conseiller / Conseillère de clientèle bancaire",
+        "appellationlibelle": "Agent(e) administratif(ive) des opérations bancaires",
+        "entreprise": {
+          "nom": "EXCELLA SERVICES",
+          "entrepriseAdaptee": false
+        },
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "natureContrat": "Contrat travail",
+        "experienceExige": "E",
+        "experienceLibelle": "6 Mois",
+        "langues": [
+          {
+            "libelle": "Anglais",
+            "exigence": "E"
+          },
+          {
+            "libelle": "Arabe",
+            "exigence": "S"
+          }
+        ],
+        "competences": [
+          {
+            "code": "121281",
+            "libelle": "Analyser la situation financière d'un client : vérification de ses revenus, de ses dettes, des dispositifs légaux et de sa capacité de remboursement",
+            "exigence": "S"
+          },
+          {
+            "code": "122889",
+            "libelle": "Collecter l'ensemble des justificatifs clients",
+            "exigence": "S"
+          },
+          {
+            "code": "300377",
+            "libelle": "Elaborer, adapter une proposition commerciale",
+            "exigence": "S"
+          },
+          {
+            "code": "300374",
+            "libelle": "Présenter et valoriser un produit ou un service",
+            "exigence": "S"
+          }
+        ],
+        "salaire": {
+          "libelle": "Annuel de 30000.0 Euros à 38000.0 Euros",
+          "complement1": "Indemnité transports",
+          "complement2": "Titres restaurant / Prime de panier",
+          "listeComplements": [
+            {
+              "code": "14",
+              "libelle": "Indemnité transports"
+            },
+            {
+              "code": "6",
+              "libelle": "Titres restaurant / Prime de panier"
+            },
+            {
+              "code": "7",
+              "libelle": "Complémentaire santé"
+            }
+          ]
+        },
+        "dureeTravailLibelle": "40H/semaine\nTravail en journée",
+        "dureeTravailLibelleConverti": "Temps plein",
+        "alternance": false,
+        "contact": {},
+        "agence": {},
+        "nombrePostes": 1,
+        "deplacementCode": "1",
+        "deplacementLibelle": "Jamais Zone départementale",
+        "qualificationCode": "6",
+        "qualificationLibelle": "Employé qualifié",
+        "codeNAF": "82.11Z",
+        "secteurActivite": "82",
+        "secteurActiviteLibelle": "Services administratifs combinés de bureau",
+        "qualitesProfessionnelles": [
+          {
+            "libelle": "Faire preuve de contrôle de soi",
+            "description": "Capacité à garder le contrôle de soi pour agir efficacement face à des situations irritantes, imprévues, stressantes."
+          },
+          {
+            "libelle": "Faire preuve de rigueur et de précision",
+            "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
+          },
+          {
+            "libelle": "Faire preuve de sens des responsabilités",
+            "description": "Capacité à engager sa responsabilité pour atteindre un objectif clairement exprimé et à signaler les éventuels freins à lever pour atteindre l'objectif."
+          }
+        ],
+        "trancheEffectifEtab": "10 à 19 salariés",
+        "origineOffre": {
+          "origine": "1",
+          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217RXPW"
+        },
+        "offresManqueCandidats": false,
+        "contexteTravail": {
+          "horaires": [
+            "40H/semaine\nTravail en journée"
+          ]
+        },
+        "entrepriseAdaptee": false,
+        "employeurHandiEngage": false,
+        "_recherche": "Chargé de clientèle",
+        "_ville_recherchee": "Paris",
+        "_score": 3,
+        "_is_remote": false
+      },
+      {
+        "id": "9821539",
+        "intitule": "Airbus atlantic - gestionnaire de la demande clients (all gender) (h/f) (H/F)",
+        "description": "Job Description:Chez Airbus Atlantic, on façonne l'aéronautique de demain !Nous vous proposons de rejoindre Airbus Atlantic, leader industriel mondial en matière d'aérostructures, de sièges pilotes et de fauteuils passagers de classe affaires et de première classe. Nous innovons sans cesse pour définir de nouveaux standards d'excellence industrielle. Nous préparons le futur pour une industrie aérospatiale compétitive et durable.Notre site Airbus Atlantic basé à Saint-Nazaire recherche son futur : Gestionnaire de la Demande clients (All Gender).Le Gestionnaire de la Demande est responsable de la qualité de la demande des pièces élémentaires et des sous-ensembles achetés ou fabriqués.A ce titre, il doit garantir la cohérence de cette demande avec les plans de production d'assemblage, sur un horizon minimum de 24 mois.Le périmètre d'activité inclut l'ensemble des sites Airbus Atlantic en France et à l'étranger.o Votre missionPour réaliser sa mission, le Gestionnaire de la Demande devra, selon un calendrier préalablement défini et communiqué :Analyser la demande dépendante (issue des plans de production d'assemblage) et la demande indépendante (Clients externes).Dénoncer et faire corriger les variations de la demande incompatibles avec les horizons de planification.Corriger, enrichir et compléter la demande à partir des informations disponibles.Présenter et faire valider la demande corrigée.Renseigner la demande validée dans le système d'information pour être exploitée par les planificateurs de production.Pour réaliser correctement sa mission, le Gestionnaire de la Demande devra être en mesure de pouvoir créer sa propre base de données à partir :D'un historique (demandes et adhérences).De sa connaissance des customisations avions planifiées sur des horizons court terme.De sa capacité à capter différents évènements pouvant impacter la demande (sécurisations, anticipations, reports...).Le Gestionnaire de la Demande devra inscrire et synchroniser ses activités dans la chaîne de planification (PIC, PDP, MRP..).o Votre profil (Ce qui fera la différence)Vous avez une expérience similaire dans un milieu industriel et maitrisez :les différentes techniques et méthodes de prévisions ;l'environnement MRP2 et les solutions informatiques mises à sa disposition ;les techniques et les horizons de planification ;les méthodes de résolution de problèmes (type 8D)les outils de la gestion de projetVous êtes autonome dans la gestion de bases de données et savez construire et définir des indicateurs pertinents pour mesurer les performances de l'activité.Vous aimez travailler en équipe et évoluer dans un environnement agile. Vous êtes une personne dynamique et enthousiaste à l'idée de contribuer au développement de projets ambitieux.Enfin, vous êtes parfaitement à l'aise pour mener une réunion en anglais.o Notre entrepriseBoostez votre carrière : Un accompagnement sur-mesure et mobilité interne boostée.Équilibre vie pro/vie perso : Bénéficiez de 6 semaines de congés payés et de RTT.Package attractif : Plan d'épargne salariale, actionnariat salarié et une mutuelle individuelle ou familiale.Engagement au quotidien : Incitation financière à la mobilité durable (vélo, covoiturage, transports) et opportunité de participer à des projets caritatifs et sociaux stimulants.Qualité de vie : Restaurant d'entreprise et un CSE dynamique (loisirs, culture, vacances).Culture inclusive : La diversité fait partie de notre ADN.Le siteSaint-Nazaire Ville : Le site de Saint-Nazaire, centre d'excellence des pièces élémentaires complexes est spécialisé, entre autres, dans l'usinage de rails et de lisses, l'étirage et l'usinage mécanique de panneaux de fuselages 3D, la production des cadres structures, l'usinage 5 axes de pièces complexes de grandes dimensions, le cintrage et le soudage de tuyauteries et le traitement de surfaces / peinture. Grâce à son activité de livraison en cycles courts (Fil Rouge), le site de Saint-Nazaire est capable de répondre en urgence aux besoins de production de ses clients.Pour en savoir plus : vidéoLes étapes vers votre nouveau JobAnalyse de votre candidature par nos recruteurs.Entretien vidéo différé (HireVue).Test d'anglais et questionnaire de personnalité.Entretiens Manager et RH pour confirmer le \"match\" technique et humain.This job requires an awareness of any potential compliance risks and a commitment to act with integrity, as the foundation for the Company's success, reputation and sustainable growth.Company:Airbus AtlanticContract Type:Permanent\n-----\nClasse Emploi (France): Classe F11Experience Level:ProfessionalJob Family:Production Planning & SchedulingBy submitting your CV or application you are consenting to Airbus using and storing information about you for monitoring purposes relating to your application or future employment. This information will only be used by Airbus.Airbus is committed to achieving workforce diversity and creating an inclusive working environment. We welcome all applications irrespective ",
+        "dateCreation": "2026-12-16T08:15:52.278Z",
+        "dateActualisation": "2026-12-16T08:15:52.278Z",
+        "lieuTravail": {
+          "libelle": "44 - Saint-Nazaire",
+          "codePostal": "44600",
+          "commune": "44184"
+        },
+        "romeCode": "M1704",
+        "romeLibelle": "Responsable service clients",
+        "appellationlibelle": "Adjoint / Adjointe service clients",
+        "entreprise": {},
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "natureContrat": "Contrat travail",
+        "experienceExige": "E",
+        "experienceLibelle": "Expérience exigée",
+        "salaire": {},
+        "alternance": false,
+        "contact": {},
+        "nombrePostes": 1,
+        "origineOffre": {
+          "origine": "2",
+          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9821539",
+          "partenaires": [
+            {
+              "nom": "AEROCONTACT",
+              "url": "https://www.aerocontact.com/emploi-aeronautique/airbus-atlantic-gestionnaire-de-la-demande-clients-all-gender-hf~1220441.html?fromref=poleemploi",
+              "logo": "https://www.francetravail.fr/logos/img/partenaires/aerocontact80.png"
+            }
+          ]
+        },
+        "contexteTravail": {},
+        "entrepriseAdaptee": false,
+        "employeurHandiEngage": false,
+        "_recherche": "Chargé de clientèle",
+        "_ville_recherchee": "Nantes",
+        "_score": 2,
+        "_is_remote": false
+      },
+      {
+        "id": "9816472",
+        "intitule": "Ingénieur commercial en Services numériques H/F",
+        "description": "RESPONSABILITÉS : \n\nSous le rattachement hiérarchique du directeur, vous rejoignez l'équipe commerciale de la Direction des Services Auvergne Rhône-Alpes afin de contribuer à son développement auprès des clients grand compte de la région.\nAu sein d'une agence de 180 collaborateurs, vous êtes en charge de développer nos offres de Services autour des environnements Workplace et Infrastructures en engagement de résultat ainsi qu'en engagement de moyen : Expertises, Life cycle services, Managed services, Produits & solutions, Reconditionnement.\nEn collaboration avec les responsables de compte (business manager), les équipes avant-vente et les équipes recrutement, vous avez la responsabilité du développement commercial (foisonnement, construction des offres, détection des opportunités), et du process de vente de bout en bout.\nVos principales responsabilités :\n- Vous êtes chargé d'identifier, analyser et comprendre les problématiques techniques des clients grand compte du domaine privé comme du public sur l'ensemble du territoire\n- Vous maintenez et renforcez votre portefeuille de comptes par le foisonnement et par la vente de nouveaux projets ou de nouvelles offres de Services : infogérance, infogérance en centre de services, assistance technique, mode projet\n- Vous développez l'activité commerciale de la Direction régionale en allant chercher des prospects parmi les DSI des grands comptes privés et publics de la région et par la détection d'opportunités d'affaires\n- Vous êtes chargé de la construction des offres en collaboration avec la direction commerciale, les équipes techniques et le marketing\n- Vous contribuez à l'élaboration des réponses aux appels d'offre et collaborez avec les équipes avant-vente pour les deals à forte envergure\n- Vous participez au process de recrutement avec les équipes de recrutement par la réalisation d'entretiens de validation des compétences et d'entretiens de préparation avant présentation client\n- Vous travaillez en synergie avec les autres activités du groupe afin de développer l'ensemble de nos offres et proposer des solutions complètes à nos clients\n\nPROFIL RECHERCHÉ : \n\nDe formation supérieure en école de commerce avec une spécialisation en informatique ou école d'ingénieur avec une spécialisation en développement commercial (bac+5), vous possédez une expérience significative dans la vente de projets et services informatiques, sur du cycle court comme du cycle long, pour des clients grands comptes de la région Occitanie.\nIdéalement, vous avez déjà évolué sur des offres à engagement de moyen (assistance technique) ainsi qu'à engagement de résultat (infogérance, centres de services, projet au forfait, mode projet), sur les environnements techniques Workplace, Infrastructure, Applicatif, et sur des enjeux de Run, Build ou Innovation.\nHomme ou femme de terrain et de conviction, vous avez un véritable attrait pour le monde du digital et possédez une forte volonté d'étendre vos savoirs dans l'IT.\nVotre pugnacité commerciale, votre sens de l'écoute, votre créativité et votre dynamisme vous permettront de rencontrer des challenges et d'évoluer au sein d'un groupe ambitieux à dimension internationale en pleine mutation.\nEnfin, votre niveau d'anglais est avancé et vous permet d'échanger à l'oral comme à l'écrit avec vos clients.",
+        "dateCreation": "2026-12-16T03:31:40.700Z",
+        "dateActualisation": "2026-12-16T03:31:40.700Z",
+        "lieuTravail": {
+          "libelle": "69 - Lyon 1er Arrondissement",
+          "codePostal": "69001",
+          "commune": "69381"
+        },
+        "romeCode": "E1113",
+        "romeLibelle": "Responsable e-commerce",
+        "appellationlibelle": "Web commercial / Web commerciale",
+        "entreprise": {
+          "nom": "ECONOCOM"
+        },
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "natureContrat": "Contrat travail",
+        "experienceExige": "E",
+        "experienceLibelle": "Expérience exigée",
+        "salaire": {},
+        "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+        "alternance": false,
+        "contact": {},
+        "nombrePostes": 1,
+        "qualificationCode": "9",
+        "qualificationLibelle": "Cadre",
+        "codeNAF": "46.51Z",
+        "secteurActivite": "46",
+        "secteurActiviteLibelle": "Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques périphériques et de logiciels",
+        "trancheEffectifEtab": "100 à 199 salariés",
+        "origineOffre": {
+          "origine": "2",
+          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9816472",
+          "partenaires": [
+            {
+              "nom": "BEETWEEN",
+              "url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/suq6et28ep8/ingenieur-commercial-en-services-numeriques-h-f",
+              "logo": "https://www.francetravail.fr/logos/img/partenaires/beetween80.png"
+            }
+          ]
+        },
+        "contexteTravail": {
+          "horaires": [
+            "35H/semaine\nTravail en journée"
+          ]
+        },
+        "entrepriseAdaptee": false,
+        "employeurHandiEngage": false,
+        "_recherche": "Account Manager",
+        "_ville_recherchee": "Lyon",
+        "_score": 2,
+        "_is_remote": false
+      },
+      {
+        "id": "217SDFV",
+        "intitule": "TELECONSEILLER en recouvrement et intermédiation financière (H/F)",
+        "description": "TELECONSEILLER en recouvrement et intermédiation financière des pensions alimentaires (ARIPA) - 15 postes\n\nLa Caf de la Haute-Garonne recrute des Téléconseiller-ères pour intégrer la plateforme nationale de l'Agence de recouvrement et d'intermédiation des pensions alimentaires (ARIPA), rattachée à la Direction des politiques familiales et sociales.\nVous rejoindrez une plateforme téléphonique à dimension nationale, dédiée au traitement des dossiers liés aux pensions alimentaires. Cette activité s'inscrit dans un environnement réglementé, où réactivité, clarté des réponses et qualité de l'accompagnement sont au cœur des enjeux.\n\nEn lien direct avec les usagers (parents créanciers, débiteurs, tiers détenteurs), vous jouez un rôle clé dans le bon fonctionnement du dispositif national de recouvrement des pensions alimentaires. Au quotidien, vous êtes l'interlocuteur-rice de confiance, informant, accompagnant et orientant les usagers.\n\nConcrètement, vous serez chargé(e) de :\n- Répondre aux appels entrants de 1er niveau à l'échelle nationale, et orienter les situations complexes\n- Conduire les échanges avec professionnalisme (écoute active, reformulation, gestion des tensions)\n- Traiter les demandes écrites (mails) dans les délais impartis\n- Rédiger des attestations et des documents à valeur juridique\n- Participer activement à la qualité de service dans le respect du cadre réglementaire.\n\nVotre posture exige de la neutralité, de l'écoute active et une capacité à faire preuve de pédagogie, notamment dans les échanges à distance avec des personnes potentiellement en difficulté ou en tension.\n\nDiplômé(e) dans l'un des domaines suivants : - Droit / Juridique / Recouvrement (Licence de droit, DUT carrières juridiques, BTS notariat, formation en procédures civiles ou familiales...), vous disposez d'une ou plusieurs expériences en lien avec : - La relation usager ou client dans un contexte juridique ou administratif - Le recouvrement, la gestion de dossiers contentieux, ou les prestations sociales - Une expérience en cabinet de commissaire de justice ou dans une étude juridique est un atout fortement apprécié\n\nCompétences/ connaissances\nCapacité à intégrer rapidement des procédures complexes et une réglementation évolutive\nAisance avec les outils collaboratifs et logiciels métiers\nExcellente communication orale et téléphonique, gestion des appels sensibles avec rigueur, clarté et bienveillance\nCapacité à travailler en équipe, dans un environnement collaboratif\nForte appétence pour la relation téléphonique, avec une bonne gestion du stress\n\nVous faites preuve de :\nRigueur et sens de l'analyse, indispensables à la bonne compréhension des situations juridiques\nCapacité de négociation et de persuasion, pour faire avancer les situations de manière constructive\nTravailler sous tension pour traiter un volume important d'appels avec constance\nAdaptabilité face à la diversité des profils et des demandes\nDiscrétion et confidentialité, dans le respect absolu du secret professionnel\n\nContrat qui débutera le 08/03/2027\nUn cadre de travail agréable, en plein centre-ville de Colomiers\nUn système de plage horaire flexible pour vous aider à concilier vie professionnelle et vie personnelle. Le contrat est proposé sur : 39H+20jrs RTT/an.\n\nProcessus de recrutement :\nPré-sélection sur candidature, suivie d'un entretien téléphonique.\nEntretien de motivation avec le service RH et les responsables d'équipe.\n\nUne formation de 17 jours est prévue à l'embauche pour vous permettre de maîtriser les fondamentaux du poste et monter en compétence sereinement.",
+        "dateCreation": "2026-12-16T12:14:41.268Z",
+        "dateActualisation": "2026-12-16T12:14:41.268Z",
+        "lieuTravail": {
+          "libelle": "31 - COLOMIERS",
+          "latitude": 43.61086,
+          "longitude": 1.334798,
+          "codePostal": "31770",
+          "commune": "31149"
+        },
+        "romeCode": "D1408",
+        "romeLibelle": "Conseiller / Conseillère clientèle à distance",
+        "appellationlibelle": "Téléopérateur / Téléopératrice",
+        "entreprise": {
+          "nom": "CAISSE D ALLOCATIONS FAMILIALES DE LA HA",
+          "entrepriseAdaptee": false
+        },
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "natureContrat": "Contrat travail",
+        "experienceExige": "E",
+        "experienceLibelle": "6 Mois",
+        "formations": [
+          {
+            "codeFormation": "13254",
+            "domaineLibelle": "Droit",
+            "niveauLibelle": "Bac+2 ou équivalents",
+            "exigence": "E"
+          }
+        ],
+        "competences": [
+          {
+            "code": "404550",
+            "libelle": "Bureautique et outils collaboratifs",
+            "exigence": "S"
+          },
+          {
+            "code": "119077",
+            "libelle": "Logiciels de gestion d'appels téléphoniques",
+            "exigence": "S"
+          },
+          {
+            "code": "476903",
+            "libelle": "Gestion du temps",
+            "exigence": "S"
+          },
+          {
+            "code": "477053",
+            "libelle": "Capacité d'adaptation",
+            "exigence": "S"
+          },
+          {
+            "code": "100541",
+            "libelle": "Techniques de communication orales, écrites et numériques",
+            "exigence": "S"
+          },
+          {
+            "code": "403822",
+            "libelle": "Adapter sa communication selon les interlocuteurs et les médias utilisés",
+            "exigence": "S"
+          },
+          {
+            "code": "503646",
+            "libelle": "Optimiser le temps de réponse aux clients",
+            "exigence": "S"
+          },
+          {
+            "code": "486851",
+            "libelle": "Répondre aux demandes d'information",
+            "exigence": "S"
+          }
+        ],
+        "salaire": {
+          "commentaire": "1917.57€ sur 14 mois",
+          "complement1": "Primes",
+          "complement2": "CSE",
+          "listeComplements": [
+            {
+              "code": "1",
+              "libelle": "Primes"
+            },
+            {
+              "code": "9",
+              "libelle": "CSE"
+            },
+            {
+              "code": "7",
+              "libelle": "Complémentaire santé"
+            },
+            {
+              "code": "14",
+              "libelle": "Indemnité transports"
+            },
+            {
+              "code": "6",
+              "libelle": "Titres restaurant / Prime de panier"
+            }
+          ]
+        },
+        "dureeTravailLibelle": "39H/semaine\nTravail en journée",
+        "dureeTravailLibelleConverti": "Temps plein",
+        "alternance": false,
+        "contact": {
+          "coordonnees1": "https://recrutement-caftoulouse.gestmax.fr/apply/2209/9/teleconseiller-en-recouvrement-et-intermediation-financiere-des-pensions-alimentaires-h-f",
+          "urlPostulation": "https://recrutement-caftoulouse.gestmax.fr/apply/2209/9/teleconseiller-en-recouvrement-et-intermediation-financiere-des-pensions-alimentaires-h-f"
+        },
+        "agence": {},
+        "nombrePostes": 1,
+        "accessibleTH": true,
+        "qualificationCode": "5",
+        "qualificationLibelle": "Employé non qualifié",
+        "codeNAF": "84.30C",
+        "secteurActivite": "84",
+        "secteurActiviteLibelle": "Distribution sociale de revenus",
+        "qualitesProfessionnelles": [
+          {
+            "libelle": "Avoir l'esprit d'équipe",
+            "description": "Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés."
+          },
+          {
+            "libelle": "Avoir le sens du service",
+            "description": "Capacité à identifier (voire anticiper) les besoins des usagers, clients (internes et externes) et à apporter une réponse adaptée afin de les satisfaire."
+          },
+          {
+            "libelle": "Faire preuve de rigueur et de précision",
+            "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
+          }
+        ],
+        "trancheEffectifEtab": "500 à 999 salariés",
+        "origineOffre": {
+          "origine": "1",
+          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217SDFV"
+        },
+        "offresManqueCandidats": false,
+        "contexteTravail": {
+          "horaires": [
+            "39H/semaine\nTravail en journée"
+          ]
+        },
+        "entrepriseAdaptee": false,
+        "employeurHandiEngage": true,
+        "_recherche": "Chargé de clientèle",
+        "_ville_recherchee": "Toulouse",
+        "_score": 1,
+        "_is_remote": false
+      },
+      {
+        "id": "9816545",
+        "intitule": "Ingénieur commercial en Services numériques H/F",
+        "description": "RESPONSABILITÉS : \n\nSous le rattachement hiérarchique du directeur régional, vous rejoignez l'équipe commerciale de la Direction des Services afin de contribuer à son développement auprès des clients grand compte de la région.\nAu sein d'une agence de 140 collaborateurs, vous êtes en charge de développer nos offres de Services autour des environnements Workplace et Infrastructures en engagement de résultat ainsi qu'en engagement de moyen : Expertises, Life cycle services, Managed services, Produits et solutions et Reconditionnement.\nEn collaboration avec les responsables de compte (business manager), les équipes avant-vente et les équipes recrutement, vous avez la responsabilité du développement commercial (foisonnement, construction des offres, détection des opportunités), et du process de vente de bout en bout.\nVos principales responsabilités :\n - Vous êtes chargé d'identifier, analyser et comprendre les problématiques techniques des clients grand compte du domaine privé comme du public sur l'ensemble du territoire Hauts-de-France et Normandie.\n - Vous maintenez et renforcez votre portefeuille de comptes par le foisonnement et par la vente de nouveaux projets ou de nouvelles offres de Services : infogérance, infogérance en centre de services, assistance technique, mode projet\n - Vous développez l'activité commerciale de la Direction régionale en allant chercher des prospects parmi les DSI des grands comptes privés et publics de la région et par la détection d'opportunités d'affaires\n - Vous êtes chargé de la construction des offres en collaboration avec la direction commerciale, les équipes techniques et le marketing\n - Vous contribuez à l'élaboration des réponses aux appels d'offre et collaborez avec les équipes avant-vente pour les deals à forte envergure\n - Vous participez au process de recrutement avec les équipes de recrutement par la réalisation d'entretiens de validation des compétences et d'entretiens de préparation avant présentation client\n - Vous travaillez en synergie avec les autres activités du groupe afin de développer l'ensemble de nos offres et proposer des solutions complètes à nos clients\n\nPROFIL RECHERCHÉ : \n\nDe formation supérieure en école de commerce ou université (bac+5), vous possédez une expérience significative dans la vente de projets et services informatiques, sur du cycle court comme du cycle long, pour des clients grands comptes de la région Hauts-de-France et Normandie.\nIdéalement, vous avez déjà évolué sur des offres à engagement de moyen (assistance technique) ainsi qu'à engagement de résultat (infogérance, centres de services, projet au forfait, mode projet), sur les environnements techniques Workplace et Infrastructure et sur des enjeux de Run, Build ou Innovation.\nHomme ou femme de terrain et de conviction, vous avez un attrait pour le monde du digital et possédez une forte volonté d'étendre vos savoirs dans l'IT.\nVotre pugnacité commerciale, votre sens de l'écoute, votre créativité, votre dynamisme et votre leadership vous permettront de rencontrer des challenges et d'évoluer au sein d'un groupe ambitieux à dimension internationale en pleine mutation.",
+        "dateCreation": "2026-12-16T03:31:42.873Z",
+        "dateActualisation": "2026-12-16T03:31:42.873Z",
+        "lieuTravail": {
+          "libelle": "59 - Lille",
+          "codePostal": "59000",
+          "commune": "59350"
+        },
+        "romeCode": "E1113",
+        "romeLibelle": "Responsable e-commerce",
+        "appellationlibelle": "Web commercial / Web commerciale",
+        "entreprise": {
+          "nom": "Econocom"
+        },
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "natureContrat": "Contrat travail",
+        "experienceExige": "E",
+        "experienceLibelle": "Expérience exigée",
+        "salaire": {},
+        "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+        "alternance": false,
+        "contact": {},
+        "nombrePostes": 1,
+        "qualificationCode": "9",
+        "qualificationLibelle": "Cadre",
+        "codeNAF": "62.03Z",
+        "secteurActivite": "62",
+        "secteurActiviteLibelle": "Gestion d'installations informatiques",
+        "trancheEffectifEtab": "50 à 99 salariés",
+        "origineOffre": {
+          "origine": "2",
+          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9816545",
+          "partenaires": [
+            {
+              "nom": "BEETWEEN",
+              "url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/qexfeuol3o8/ingenieur-commercial-en-services-numeriques-h-f",
+              "logo": "https://www.francetravail.fr/logos/img/partenaires/beetween80.png"
+            }
+          ]
+        },
+        "contexteTravail": {
+          "horaires": [
+            "35H/semaine\nTravail en journée"
+          ]
+        },
+        "entrepriseAdaptee": false,
+        "employeurHandiEngage": false,
+        "_recherche": "Account Manager",
+        "_ville_recherchee": "Lille",
+        "_score": 1,
+        "_is_remote": false
+      },
+      {
+        "id": "9811879",
+        "intitule": "Conseiller(ère) de clientèle (H/F)",
+        "description": " NOUS RECRUTONS !\n\nConseiller(ère) de clientèle - Bouygues Telecom Aulnoy Lez Valenciennes (H/F)\n\nVous aimez le contact client, les challenges et le travail en équipe ? Rejoignez-nous !\n\nAu sein de notre magasin Bouygues Telecom de Aulnoy Lez Valenciennes, nous recherchons un(e) conseiller(ère) de clientèle dynamique et motivé(e), prêt(e) à relever des défis et à contribuer à la réussite collective du magasin.\n\n Votre mission\n\n* Accueillir, conseiller et accompagner chaque client en lui proposant des solutions adaptées à ses besoins.\n* Commercialiser nos offres mobiles, nos forfaits et nos solutions télécoms.\n* Atteindre les objectifs commerciaux et participer activement à la performance du magasin.\n* Garantir une expérience client de qualité et contribuer à la fidélisation de notre clientèle.\n* Travailler en équipe pour partager les bonnes pratiques et atteindre les objectifs collectifs.\n\n Le profil que nous recherchons\n\nVous êtes :\n\n* Dynamique et souriant(e), avec un excellent sens du contact.\n* À l'écoute et attentif(ve) aux besoins des clients.\n* Proactif(ve), capable de prendre des initiatives et de saisir les opportunités commerciales.\n* Challengeur(se), motivé(e) par les objectifs et le goût du résultat.\n* Esprit d'équipe, avec l'envie de réussir ensemble.\n* Engagé(e) et rigoureux(se), prêt(e) à répondre aux exigences du métier et à vous investir pleinement dans vos missions.\n\nUne première expérience commerciale est un plus. Votre motivation, votre savoir-être et votre envie de progresser feront la différence !\n\n Les conditions du poste\n\n* Contrat : CDI\n* Temps de travail : 37 h 30 par semaine\n* Lieu : Magasin Bouygues Telecom de Troyes\n* Horaires : travail du lundi au samedi, avec un jour de repos fixe dans la semaine.\n\n Prêt(e) à relever le défi ?\n\nSi vous aimez le commerce, le contact humain et les challenges, et que vous souhaitez évoluer dans un environnement dynamique, nous avons hâte de vous rencontrer !\n\nRejoignez notre équipe et faisons la différence ensemble !",
+        "dateCreation": "2026-12-16T03:01:22.868Z",
+        "dateActualisation": "2026-12-16T03:01:22.868Z",
+        "lieuTravail": {
+          "libelle": "59 - Aulnoy-lez-Valenciennes",
+          "codePostal": "59300",
+          "commune": "59032"
+        },
+        "romeCode": "D1212",
+        "romeLibelle": "Vendeur / Vendeuse en équipement de la maison",
+        "appellationlibelle": "Vendeur / Vendeuse en articles d'électricité",
+        "entreprise": {
+          "nom": "FREECOM SAS"
+        },
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "natureContrat": "Contrat travail",
+        "experienceExige": "E",
+        "experienceLibelle": "Expérience exigée",
+        "salaire": {},
+        "dureeTravailLibelle": "37H/semaine",
+        "alternance": false,
+        "contact": {},
+        "nombrePostes": 1,
+        "origineOffre": {
+          "origine": "2",
+          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9811879",
+          "partenaires": [
+            {
+              "nom": "SKELLO",
+              "url": "https://join.com/companies/freecom-sas-207871/17043474-conseiller-ere-de-clientele?pid=d0c6f59b69df21dc4528",
+              "logo": "https://www.francetravail.fr/logos/img/partenaires/skello80.png"
+            }
+          ]
+        },
+        "contexteTravail": {
+          "horaires": [
+            "37H/semaine"
+          ]
+        },
+        "entrepriseAdaptee": false,
+        "employeurHandiEngage": false,
+        "_recherche": "Chargé de clientèle",
+        "_ville_recherchee": "Lille",
+        "_score": 1,
+        "_is_remote": false
+      },
+      {
+        "id": "9819155",
+        "intitule": "ENCAISSEMENT - Conseiller-ère Services et Expériences Client (H/F) - CDD 25h",
+        "description": "Chez Decathlon, notre passion du commerce et de la relation client est aussi forte que celle du sport .\nIci, on ne se contente pas d'encaisser un achat :\non crée des expériences, on accueille avec le sourire, on fidélise avec sincérité .\nSi tu aimes le contact humain, que tu trouves du sens dans chaque interaction, et que tu veux avoir un impact direct sur la satisfaction client, alors ce métier est fait pour toi.\nDecathlon est engagé dans l'inclusion et la non-discrimination, et agit ainsi quotidiennement en faveur du handicap, des séniors, de la mixité sociale, de l'égalité entre les femmes et les hommes.\n\nChez Decathlon, nous recrutons avant tout des personnalités.\nTa mission :\nfaire de chaque moment avec nos clients une expérience fluide, agréable et mémorable - du premier \"bonjour\" jusqu'à la dernière transaction.\n\nTon quotidien, ce sera :\nAccueillir chaque client comme un invité de marque :\nen magasin ou à distance, tu proposes des solutions claires, pratiques et personnalisées (retours, location, seconde vie, financement...).\nOffrir une expérience de paiement simple, rapide et adaptée à chaque situation (caisse classique, mobile, self check-out...).\nGérer les commandes en ligne (click & collect, ship from store...) avec efficacité, traçabilité et convivialité lors du retrait.\n\nChez Decathlon, tu n'es jamais \"juste en caisse\" :\ntu es un véritable créateur rice de lien et d'émotion , un maillon essentiel de notre réussite collective.\nCe qu'on recherche chez toi :\nTu aimes profondément le contact humain et tu prends plaisir à aider, orienter, rassurer.\nTu es commerçant e dans l'âme :\nvendre intelligemment, proposer un service en plus, personnaliser l'échange... c'est ton truc ! Tu es dynamique, rigoureux se, réactif ve - tu aimes quand ça bouge, mais toujours avec soin.\nTu es à l'aise avec les outils digitaux et tu sais gérer plusieurs canaux (physique, en ligne...).\nTu adores travailler en équipe, apprendre, progresser et contribuer à une aventure commune.\n\nChez Decathlon, ton sourire compte, ton sens du service fait la différence, et ta progression est encouragée .\nRejoins une entreprise où le commerce se vit avec passion, et où chaque talent a sa place .\nDecathlon les terrasses du port est situé dans le 2ème arrondissement de Marseille .\nNous nous trouvons dans le magnifique centre commercial des terrasses du port .\nCentre commercial surplombant la mer, la plus belle destination shopping de Marseille.",
+        "dateCreation": "2026-12-16T07:04:22.208Z",
+        "dateActualisation": "2026-12-16T07:04:22.208Z",
+        "lieuTravail": {
+          "libelle": "13 - Marseille",
+          "commune": "13055"
+        },
+        "romeCode": "D1505",
+        "romeLibelle": "Hôte / Hôtesse de caisse",
+        "appellationlibelle": "Hôte / Hôtesse de caisse services clients",
+        "entreprise": {
+          "nom": "DECATHLON"
+        },
+        "typeContrat": "CDI",
+        "typeContratLibelle": "CDI",
+        "natureContrat": "Contrat travail",
+        "experienceExige": "E",
+        "experienceLibelle": "Expérience exigée",
+        "salaire": {},
+        "alternance": false,
+        "contact": {},
+        "nombrePostes": 1,
+        "codeNAF": "68.20B",
+        "secteurActivite": "68",
+        "secteurActiviteLibelle": "Location de terrains et d'autres biens immobiliers",
+        "origineOffre": {
+          "origine": "2",
+          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9819155",
+          "partenaires": [
+            {
+              "nom": "CLIC_SPORT",
+              "url": "https://www.clicandsport.fr/offre-emploi/ido/988670.aspx?utm_source=pole-emploi&utm_medium=referral&utm_campaign=flux",
+              "logo": "https://www.francetravail.fr/logos/img/partenaires/clic_sport80.png"
+            }
+          ]
+        },
+        "contexteTravail": {},
+        "entrepriseAdaptee": false,
+        "employeurHandiEngage": false,
+        "_recherche": "Chargé de clientèle",
+        "_ville_recherchee": "Marseille",
+        "_score": 0,
+        "_is_remote": false
+      },
+      {
+        "id": "9818655",
+        "intitule": "Téléconseiller / Téléconseillère (H/F)",
+        "description": "Qui sommes-nous ?\n\nLeader français, indépendant du middle market des centres de contact, Teletech a été créé en 1993 avec l'ambition de mettre au service de ses clients professionnels, des solutions omnicanales afin d'offrir à leurs prospects et clients un parcours client aux petits oignons !\n\nTeletech est une filiale du Groupe FINARE. Avec plus de 1350 collaborateurs répartis dans 3 pays, les activités du Groupe s'articulent autour de trois pôles : l'Assurance, la Gestion de Patrimoine et les Services.\n\nPositionné sur la branche Services du Groupe Finare, les offres de services de Teletech se déploient sur l'ensemble du parcours client : information prospects, acquisition client, support, service après-vente, fidélisation et vente en rebond.\n\nFort de nos 8 sites en France et 2 sites au Maroc, nous sommes en mesure de répondre à la demande de nos clients sur l'ensemble du territoire. À ce jour, c'est plus de 500 collaborateurs qui accompagnent au quotidien nos clients finaux.\n\nLes clés de notre réussite : Engagement, Performance, Innovation, Capital Humain.\n\nDans le cadre de la poursuite de notre développement, nous recrutons en CDD des Conseillers clientèle enthousiastes à l'idée de devenir avec nous, des experts de la relation client.\n\nLe profil : plus que des diplômes, nous recherchons des qualités humaines !\nEt si c'était toi ?\n Nous cherchons avant tout des collaborateurs avec un bel esprit d'équipe, autonomes, curieux, dynamiques, qui aiment les challenges et souhaitent s'épanouir et évoluer au sein d'une structure ou les liens entre collègues sont très forts. Des personnes avec des valeurs humaines solides, nécessaires à l'apprentissage d'un métier qui peut être nouveau, mais tellement passionnant et enrichissant. Les profils atypiques ou les personnes en reconversion professionnelle sont les bienvenus !\n Tu n'as pas d'expérience en relation client ? Pas d'inquiétude ! Une formation est assurée lors de ton intégration. Tu te familiariseras également à l'utilisation de nos outils pour mener à bien tes missions et atteindre tes objectifs.\n En quoi consistera ton poste ?\n Le poste est à pourvoir sur notre centre d'appel de Dijon, situé Quai Nicolas Rolin. Nous recrutons des conseillers clientèle sur plusieurs prestations en réception d'appels (énergie, laboratoire médical et service public)\n \n \n\n-  Concrètement, tu seras amené(e) à :Réceptionner les appels et traiter les mails de professionnels et de particuliers ;\n- Analyser les demandes, informer et proposer les solutions les plus adaptées ;\n- Être le garant d'une qualité de service irréprochable.\nAu-delà des compétences métiers, tu te démarqueras avant tout par ton grand sens du relationnel, ta capacité d'écoute et d'adaptation.\n \n Pourquoi nous rejoindre ?\n\n- Une équipe engagée et dynamique.\n- Un environnement convivial, grâce à un véritable esprit d'équipe et un espace de travail agréable (places attitrés, mis à disposition d'ordinateurs fixes et portables, cadre silencieux).\n- Un équilibre vie professionnelle / vie personnelle : rythme de travail hebdomadaire de 36 heures sur 5 jours du lundi au vendredi, horaires de travail fixes (9h00 à 18h00), 0,5 jours de RTT par mois, possibilité de télétravail après 6 mois d'ancienneté.\n- Avantages CSE (chèques cadeaux, évènements entreprise.).\n- Tickets restaurant.\n-  Mutuelle entreprise.\n- Remboursement de 60% du titre de transport.\n- Rémunération : SMIC + primes\n\n Processus de recrutement ?\n \n Un premier échange téléphonique ou mail avec notre Chargée de recrutement. Si cette première étape est validée, tu participeras à une session collective de recrutement suivie d'un entretien individuel avec un manager ou la RH.\n \n Notre petit plus ?\n \n En tant qu'employeur responsable et engagé, Teletech est signataire de la charte de la diversité. Nous offrons les mêmes opportunités professionnelles aux talents de tous horizons, indépendamment de l'âge, l'origine, l'orientation sexuelle, le handicap.\n Ça te donne envie ? C'est sûrement",
+        "dateCreation": "2026-12-16T06:03:03.663Z",
+        "dateActualisation": "2026-12-16T06:03:03.663Z",
+        "lieuTravail": {
+          "libelle": "21 - Dijon",
+          "codePostal": "21000",
+          "commune": "21231"
+        },
+        "romeCode": "D1408",
+        "romeLibelle": "Conseiller / Conseillère clientèle à distance",
+        "appellationlibelle": "Téléconseiller / Téléconseillère",
+        "entreprise": {
+          "nom": "TELETECH International Dijon"
+        },
+        "typeContrat": "CDD",
+        "typeContratLibelle": "CDD - 50 Jour(s)",
+        "natureContrat": "Contrat travail",
+        "experienceExige": "E",
+        "experienceLibelle": "0 An(s)",
+        "salaire": {
+          "libelle": "Mensuel de 1898.0 Euros à 1898.0 Euros"
+        },
+        "dureeTravailLibelle": "35H/semaine\nTravail en journée",
+        "alternance": false,
+        "contact": {},
+        "nombrePostes": 1,
+        "codeNAF": "82.20Z",
+        "secteurActivite": "82",
+        "secteurActiviteLibelle": "Activités de centres d'appels",
+        "trancheEffectifEtab": "100 à 199 salariés",
+        "origineOffre": {
+          "origine": "2",
+          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9818655",
+          "partenaires": [
+            {
+              "nom": "LAYAN",
+              "url": "https://jobs.layan.eu/fr/offer-of-teletech-no-120960/56",
+              "logo": "https://www.francetravail.fr/logos/img/partenaires/layan80.png"
+            }
+          ]
+        },
+        "contexteTravail": {
+          "horaires": [
+            "35H/semaine\nTravail en journée"
+          ]
+        },
+        "entrepriseAdaptee": false,
+        "employeurHandiEngage": false,
+        "_recherche": "Chargé de clientèle",
+        "_ville_recherchee": "Remote",
+        "_score": 0,
+        "_is_remote": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
     "count": 7,
     "offres": [
       {
@@ -6298,971 +6882,6 @@
         "_ville_recherchee": "Paris",
         "_score": 0,
         "_is_remote": false
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "count": 12,
-    "offres": [
-      {
-        "id": "9346821",
-        "intitule": "Key Account Manager On Trade France (H/F)",
-        "description": "RESPONSABILITÉS : \n\nAfin de poursuivre le développement de nos ventes au sein du circuit traditionnel France, nous recrutons en contrat à durée indéterminée un.e Key Account Manager On Trade France\n\n\nRattaché.e à la Direction Commerciale, vous êtes responsable du développement et de la gestion des comptes clés régionaux / nationaux du circuit CHR (chaînes de restauration, groupes hôteliers, réseaux organisés et clients stratégiques).\nÀ ce titre, vous pilotez la relation commerciale avec les comptes stratégiques, négociez les accords nationaux et assurez le déploiement des partenariats sur le terrain en lien avec les équipes commerciales.\n\n -  Développement des Comptes Clés Nationaux CHR\n - Définir et déployer la stratégie commerciale auprès des comptes clés régionaux et nationaux CHR ;\n - Identifier et prospecter de nouveaux comptes stratégiques (chaînes, groupes, réseaux organisés) ;\n - Développer le chiffre d'affaires et la rentabilité des comptes existants ;\n - Construire des partenariats durables avec les clients clés ;\n - Mettre en œuvre les plans d'action nécessaires au développement de la présence et de la part de marché.\n\n\n\n\n -  Négociations Commerciales\n - Conduire les négociations régionales/nationales avec les comptes clés (référencements, conditions tarifaires, accords cadres) ;\n - Définir les objectifs de développement par client (CA, volumes, mix produits) ;\n - Construire et piloter les plans d'affaires annuels ;\n - Assurer le suivi et l'optimisation des conditions commerciales ;\n - Garantir la bonne application des accords négociés.\n\n\n\n\n -  Pilotage & Déploiement Opérationnel\n - Coordonner le déploiement des accords avec les équipes commerciales terrain ;\n - Assurer la visibilité et la présence des marques au sein des réseaux CHR ;\n - Accompagner les équipes dans la mise en œuvre des activations clients (animations, opérations, cartes) ;\n - Veiller à la cohérence des actions menées avec la stratégie commerciale nationale ;\n - Être l'interface entre les clients, le marketing et les équipes internes.\n\n\n\n\n -  Analyse & Reporting\n - Assurer le suivi de la performance des comptes (CA, volumes, rentabilité, distribution) ;\n - Analyser les résultats et proposer des plans d'action correctifs ;\n - Suivre les budgets commerciaux et les investissements clients ;\n - Assurer un reporting régulier auprès de la Direction Commerciale ;\n - Participer à l'élaboration de la stratégie commerciale nationale.\n\nPROFIL RECHERCHÉ : \n\nIssu.e d'une formation supérieure commerciale (Bac+3 à Bac+5, type BTS, DUT Techniques de Commercialisation, Bachelor, Master Commerce ou spécialisé Vins & Spiritueux), vous justifiez d'une expérience significative dans la gestion de comptes clés, idéalement acquise dans les secteurs des vins & spiritueux ou du CHR.\nVous avez une solide expérience de la négociation nationale auprès de clients stratégiques et maîtrisez parfaitement les enjeux du circuit CHR ainsi que ses principaux acteurs. Votre forte orientation business, associée à une véritable culture du résultat, vous permet de développer durablement le chiffre d'affaires et la rentabilité de vos comptes.\nUne expérience dans l'univers des vins & spiritueux constitue un atout majeur, tout comme une formation spécialisée (type WSET, sommellerie).\nÀ l'aise avec les outils digitaux et notamment les CRM, vous disposez d'excellentes capacités d'analyse et d'une vision stratégique vous permettant d'identifier des leviers de croissance pertinents.\nReconnu.e pour vos qualités relationnelles et votre sens de la négociation, vous savez créer des partenariats solides et de confiance. Autonome, rigoureux/euse et proactif/ve, vous faites preuve d'initiative dans la gestion et le développement de votre portefeuille.\nL'anglais professionnel est requis pour échanger avec les équipes internationales.\n\n\nAdVini collabore avec des organismes, acteurs de l'insertion professionnelle des personnes en situation de handicap, pour offrir un environnement de travail inclusif. Quelle que soit votre situation, si vous avez les compétences requises, nous serions ravis de vous rencontrer.\n\nPour candidater\nMerci de bien vouloir nous adresser votre CV. Un court questionnaire de qualification vous sera proposé lors de votre candidature. Vous pouvez également joindre, si vous le souhaitez, une lettre de motivation ou un message d'accompagnement.\n  \nProcessus de recrutement\nSi votre candidature est sélectionnée, vous rencontrerez le manager et un.e membre des Ressources Humaines en présentiel ou en visioconférence.\n\n\nType de poste : CDI\nDébut de contrat : dès que possible\nLieu de travail (lié à votre domicile) : Paris (75) / Bordeaux (33) ou grandes villes à < d'1h de Paris (Reims...) - déplacements à prévoir pour les besoins de vos missions (France - Maisons de Vin/Clients)\nAutres informations : rémunération fixe + variable, mutuelle familiale (prise en charge à 100% par l'entreprise), 13ème mois, CSE",
-        "dateCreation": "2026-12-01T03:31:46.565Z",
-        "dateActualisation": "2026-12-01T03:31:46.565Z",
-        "lieuTravail": {
-          "libelle": "75 - Paris 2e Arrondissement",
-          "codePostal": "75002",
-          "commune": "75102"
-        },
-        "romeCode": "C1305",
-        "romeLibelle": "Opérateur / Opératrice sur marchés financiers",
-        "appellationlibelle": "Opérateur / Opératrice back-office",
-        "entreprise": {
-          "nom": "ADVINI"
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 61000.0 Euros à 69000.0 Euros"
-        },
-        "dureeTravailLibelle": "38H/semaine\nTravail en journée",
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "qualificationCode": "9",
-        "qualificationLibelle": "Cadre",
-        "codeNAF": "46.34Z",
-        "secteurActivite": "46",
-        "secteurActiviteLibelle": "Commerce de gros (commerce interentreprises) de boissons",
-        "trancheEffectifEtab": "250 à 499 salariés",
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9346821",
-          "partenaires": [
-            {
-              "nom": "BEETWEEN",
-              "url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/3xkm476bnz8/key-account-manager-on-trade-france-h-f",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/beetween80.png"
-            }
-          ]
-        },
-        "contexteTravail": {
-          "horaires": [
-            "38H/semaine\nTravail en journée"
-          ]
-        },
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
-        "_ville_recherchee": "Paris",
-        "_score": 4,
-        "_is_remote": false
-      },
-      {
-        "id": "9341006",
-        "intitule": "Ingénieur commercial / Ingénieure commerciale (H/F)",
-        "description": "LES MISSIONS :\n        \nBasé à Paris (présence 12 jours/semaine), vous développez le marché France avec le soutien de nos équipes techniques et avant-vente. Enjeux prioritaires : accélérer la génération dopportunités, structurer un pipe robuste sur grands comptes et atteindre un objectif annuel ambitieux. Vos missions :\n\n * Prospection multicanale et prise de rendez-vous qualifiés (événements, social selling, outreach assisté par agents).\n * Qualification des besoins, cadrage et co-construction des offres avec ingénierie avant-vente, PM et experts IA.\n * Conduite du cycle de vente complet (612 mois), négociation et closing face à des interlocuteurs C-level.\n * Suivi et fidélisation sur projets stratégiques, pilotage via CRM (PipeDrive), reporting et feedback marché.\n * Veille et animation dun point de vue conseil pour créer de la valeur différenciante.\n        \n        \nLE PROFIL RECHERCHÉ :\n        \n* 8 ans d'expérience minimum en vente B2B, idéalement dans les services digitaux, IT ou en agence. Vous maîtrisez l'ensemble du cycle de vente, de la prospection au closing.\n * Un vrai tempérament de chasseur : vous aimez prospecter, convaincre, négocier et surtout signer. La conquête de nouveaux clients est votre moteur.\n * La culture du résultat dans le sang : les objectifs vous stimulent, la performance vous motive et les succès commerciaux vous donnent envie d'aller encore plus loin. Vous connaissez vos chiffres et aimez dépasser vos objectifs.\n * De la méthode et de la rigueur : vous savez structurer votre prospection, piloter votre pipeline, suivre vos KPIs et anticiper vos résultats.\n * Une vraie aisance face aux décideurs : vous savez ouvrir des portes et convaincre des interlocuteurs C-Level dans le cadre de cycles de vente complexes.\n * Une appétence pour le digital (UX/UI, data, IA, développement web et mobile)\n * Un anglais courant (B2/C1).\n * Un réseau actif auprès de décideurs (DG, directions marketing, communication, digitales ou commerciales)\n        \n        \nLES AVANTAGES :\n        \n* Exposition à des projets denvergure et technologies de pointe, dans un environnement international et multiculturel.\n * Offre bout-en-bout différenciante (conception à delivery) pour un impact commercial fort et mesurable.\n * Culture dentreprise bienveillante, collaborative et orientée résultat.\n * Formations continues et un accompagnement personnalisé.\n * Perspectives dévolution réelles sur comptes stratégiques et rôles élargis.\n * Rémunération attractive : 60k de fixe + variable déplafonné + télétravail\n        \nPOURQUOI POSTULER AVEC UPTOO ?\n1. +700 postes de commerciaux en quelques clics,\n2. Réponse sous 48h,\n3. RDV sous 7 jours,\nLe reste, c'est vous !\n\n    ",
-        "dateCreation": "2026-12-01T00:00:49.970Z",
-        "dateActualisation": "2026-12-02T00:00:48.939Z",
-        "lieuTravail": {
-          "libelle": "75 - Paris 1er Arrondissement",
-          "codePostal": "75001",
-          "commune": "75101"
-        },
-        "romeCode": "D1420",
-        "romeLibelle": "Cadre Technico-commercial / Cadre Technico-commerciale",
-        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale",
-        "entreprise": {
-          "nom": "UPTOO\n        "
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 60000.0 Euros à 90000.0 Euros"
-        },
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9341006",
-          "partenaires": [
-            {
-              "nom": "UPTOO",
-              "url": "https://uptoo.fr/emploi/postuler/50954/start?utm_source=poleemploi&utm_medium=affiliate&utm_campaign=plan-media",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/uptoo80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
-        "_ville_recherchee": "Remote",
-        "_score": 3,
-        "_is_remote": true
-      },
-      {
-        "id": "9368249",
-        "intitule": "Responsable support client f/h (H/F)",
-        "description": "Safran est un groupe international de haute technologie opérant dans les domaines de l'aéronautique (propulsion, équipements et intérieurs), de l'espace et de la défense. Sa mission : contribuer durablement à un monde plus sûr, où le transport aérien devient toujours plus respectueux de l'environnement, plus confortable et plus accessible. Implanté sur tous les continents, le Groupe emploie 110 000 collaborateurs pour un chiffre d'affaires de 31,3 milliards d'euros en 2025, et occupe, seul ou en partenariat, des positions de premier plan mondial ou européen sur ses marchés. \n\nSafran est la 2ème entreprise du secteur aéronautique et défense du classement « World's Best Companies 2025 » du magazine TIME.\n\n\n\nSafran Cabin est n°1 mondial des intérieurs d'avions. Safran Cabin fournit des aménagements intérieurs innovants, intelligents et responsables, et des équipements avancés de gestion de l'eau et des déchets.\n\nIci, vous développez vos compétences et évoluez au sein d'une communauté d'experts qui vous enrichit chaque jour.\n\nIci, la collaboration connecte nos équipes à travers le monde.\n\nLe saviez-vous ? Nous avons déjà volé ensemble !\n\nEnvie de nous rejoindre ? En savoir plus sur Safran Cabin  (hyperlink pour la partie soulignee: https://www.safran-group.com/fr/societes/safran-cabin)\n\n\n\nParce que nous sommes persuadés que chaque talent compte, nous valorisons et encourageons les candidatures de personnes en situation de handicap pour nos opportunités d'emploi.\n\n\nDescriptif missionRattaché(e) au/à la Directeur(trice) Support Client de la région, le/la Responsable Support Client (CSM) est responsable de la relation globale avec un portefeuille de comptes clients ainsi que de l'ensemble des sujets liés au support client.\n\nLe/la CSM constitue le premier niveau d'escalade pour les réclamations clients et représente la voix du client au sein de Safran Cabin Services.\n\n\n\nIl/elle assure le suivi et le pilotage de la gestion des pièces de rechange et des réparations, notamment à travers l'alignement du carnet de commandes (backlog). Il/elle travaille en étroite collaboration avec les services Achats des compagnies aériennes afin de s'assurer que les carnets de commandes sont régulièrement réconciliés et mis à jour.\n\n\n\nLe/la CSM est responsable du suivi de la satisfaction client, notamment à travers des tableaux de bord et indicateurs de performance internes et externes.\n\n\n\nDans le cadre de ses fonctions, le/la CSM est amené(e) à effectuer des visites sur les sites clients en Europe, son portefeuille étant composé de plusieurs clients européens.\n\n\n\nPrincipales responsabilités :\n\n- Garantir la satisfaction client, mesurée au travers des tableaux de bord des avionneurs et des indicateurs internes.\n\n- Développer de nouvelles relations avec les clients et construire des relations durables.\n\n- Être le point de contact privilégié pour l'ensemble des sujets concernant les clients de son portefeuille.\n\n- Prendre en charge les problématiques clients et en assurer le suivi jusqu'à leur résolution.\n\n- Tenir à jour des données fiables et documenter les actions et échanges liés au support client dans l'outil CRM.\n\n- Organiser et réaliser des réunions sur les sites clients selon les besoins, notamment :\n\n- Program Review Meetings (PRM), Technical Review Meetings (TRM), Executive Review Meetings (ERM).\n\n- Rédiger les comptes rendus à l'issue des visites clients et assurer le suivi des actions et engagements jusqu'à leur clôture.\n\n- Élaborer et suivre les indicateurs clés de performance (KPI).\n\n- Analyser les données afin d'identifier les tendances et les axes d'amélioration.\n\n- Être le point focal concernant les réclamations liées à la performance : coordination avec les équipes Garantie pour valider les données relatives aux réclamations, négociation des accords avec les clients et suivi des réclamations.\n\n- Examiner, suivre et diffuser les rapports relatifs aux carnets de commandes clients et mettre en oeuvre les actions nécessaires pour prévenir les retards de livraison.\n\n- Accompagner le service Finance dans le recouvrement des créances clients en retard, en identifiant les bons interlocuteurs et en traitant les problématiques systémiques ou récurrentes afin de mettre en place des actions correctives.\n\n- Fournir un support technique de niveaux 1 et 2, en utilisant notamment les manuels de maintenance des composants (CMM) et les données issues des plans techniques.",
-        "dateCreation": "2026-12-01T08:15:44.976Z",
-        "dateActualisation": "2026-12-01T08:15:44.976Z",
-        "lieuTravail": {
-          "libelle": "31 - Colomiers",
-          "codePostal": "31770",
-          "commune": "31149"
-        },
-        "romeCode": "H1106",
-        "romeLibelle": "Responsable support technique clients",
-        "appellationlibelle": "Responsable centre de support client",
-        "entreprise": {},
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {},
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9368249",
-          "partenaires": [
-            {
-              "nom": "AEROCONTACT",
-              "url": "https://www.aerocontact.com/emploi-aeronautique/responsable-support-client-fh~1216268.html?fromref=poleemploi",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/aerocontact80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Toulouse",
-        "_score": 2,
-        "_is_remote": false
-      },
-      {
-        "id": "9346362",
-        "intitule": "Ingénieur commercial Cybersécurité H/F",
-        "description": "RESPONSABILITÉS : \n\nMission principale\nDévelopper l'activité cybersécurité sur le marché public en région Pays de la Loire, avec un focus particulier sur le développement du partenariat Gigalis\nResponsabilités principales\n - Développement commercial - Marché public en priorité et marché privé\n - Identifier et développer les opportunités, piloter les réponses aux appels d'offres et positionner les offres Heliaq sur les enjeux cyber.\n - Développement du partenariat Gigalis\n - Être le référent IC Cyber Heliaq Solutions, développer la visibilité et activer les opportunités via le réseau régional.\n - Animation et cross-selling\n - Développer le cross-selling avec les autres agences de la région, animer les actions terrain et contribuer à la dynamique de la BU Cyber.\n - Pilotage du business\n - Suivre les opportunités via le CRM, structurer le pipe et piloter les projets en lien avec les équipes techniques\n\nPROFIL RECHERCHÉ : \n\nProfil recherché\nExpérience commerciale IT/cyber, connaissance du marché public, capacité à développer un réseau et travailler en transverse.\n\nPackage et informations complémentaires :  \n - Véhicule de fonction dédié avec carte essence / péage\n - Package salaire selon expérience : 55000 à 75000€\n - Accord de télétravail\n - Tickets restaurant : valeur 8€ avec prise en charge en 60% par l'employeur\n - Mutuelle prise en charge à 80% de l'employeur sur la formule individuelle + enfants\n - Prime de participation\n - Accès au Plan épargne groupe\n - Avantages CSE\n\nDans le cadre de notre engagement dans la lutte contre toute forme de discrimination dans l'emploi, nous ne recrutons que des compétences et des aptitudes professionnelles. Le savoir être, la capacité à représenter notre entreprise et nos valeurs sont importants pour nous. Nous participons également chaque jour à promouvoir la diversité et agissons pour l'égalité professionnelle entre les hommes et les femmes, les jeunes, les seniors, les personnes en situation de handicap...",
-        "dateCreation": "2026-12-01T03:31:27.861Z",
-        "dateActualisation": "2026-12-01T03:31:27.861Z",
-        "lieuTravail": {
-          "libelle": "44 - Nantes",
-          "codePostal": "44000",
-          "commune": "44109"
-        },
-        "romeCode": "D1420",
-        "romeLibelle": "Cadre Technico-commercial / Cadre Technico-commerciale",
-        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale",
-        "entreprise": {
-          "nom": "Heliaq Solutions"
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 55000.0 Euros à 75000.0 Euros"
-        },
-        "dureeTravailLibelle": "37H/semaine\nTravail en journée",
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "qualificationCode": "9",
-        "qualificationLibelle": "Cadre",
-        "codeNAF": "62.02A",
-        "secteurActivite": "62",
-        "secteurActiviteLibelle": "Conseil en systèmes et logiciels informatiques",
-        "trancheEffectifEtab": "50 à 99 salariés",
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9346362",
-          "partenaires": [
-            {
-              "nom": "BEETWEEN",
-              "url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/wuoeped0b48/ingenieur-commercial-cybersecurite-h-f",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/beetween80.png"
-            }
-          ]
-        },
-        "contexteTravail": {
-          "horaires": [
-            "37H/semaine\nTravail en journée"
-          ]
-        },
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
-        "_ville_recherchee": "Remote",
-        "_score": 1,
-        "_is_remote": true
-      },
-      {
-        "id": "217CGTB",
-        "intitule": "Conseiller en assurances B2C - H/F - Rouen (H/F)",
-        "description": "Rejoignez l'aventure Groupe Magnolia, la marketplace n°1 en Assurance de Prêt ! Vous souhaitez booster votre carrière au sein d'un groupe en pleine ascension ? Bienvenue au sein du Groupe Magnolia, avec 400 000 clients et une croissance de +20% de CA par an ! \n\nNotre ambition :\n- Challenger la monopolisation des banques,\n- Redonner du pouvoir d'achat aux emprunteurs grâce à une expérience 100% digitale, simple, fluide et mobile-first.\n\nPourquoi rejoindre le Groupe Magnolia ?\n- Une entreprise dynamique, 100% digitale, qui avance vite.\n- Une culture du collectif, de la proximité et une vraie ambiance de travail conviviale.\n- Un groupe engagé pour l'égalité des chances et le développement de ses collaborateurs.\n- Le Groupe a obtenu la médaille Platinium / Employees+ ChooseMyCompany pour son engagement en faveur de l'expérience collaborateur, de la qualité de vie et des conditions de travail et du bien-être de ses équipes.\n\nAu sein du Groupe Magnolia, le développement commercial est au cœur de notre croissance et de notre réussite. Nous recherchons un(e) conseiller ou conseillère en assurances, motivé(e) par le développement des ventes et la satisfaction client. Rattaché(e) au pôle Sales B2C, vous jouez un rôle clé dans l'accompagnement des clients dans leurs projets de financement en leur proposant des solutions d'assurance adaptées.\nVous bénéficierez d'un environnement dynamique où votre expertise en assurance, votre sens du service et votre capacité à négocier seront valorisés. \n\nVos rôles et responsabilités :\nDéveloppement commercial :\n- Conseiller et accompagner les client(e)s dans le choix de leur assurance emprunteur, en leur fournissant des informations claires et précises.\n- Analyser les besoins spécifiques de chaque client(e) et proposer des solutions d'assurance adaptées à leur profil et à leur projet.\n- Négocier avec les client(e)s afin de conclure les contrats dans un esprit de satisfaction mutuelle.\n- Etablir les devis et les contrats d'assurance emprunteur\n- Réceptionner et suivre les dossiers clients auprès des compagnies partenaires\n\nAmélioration continue :\n- Collaborer avec les équipes internes pour assurer un service client fluide et efficace.\n\nVeille métier :\n- Maintenir une veille réglementaire et commerciale pour optimiser l'offre proposée.\n- Maîtrise des techniques de vente, avec une capacité à analyser rapidement les besoins. \n- À l'aise avec la la communication à distance (téléphone, e-mails, outils digitaux) \n- Goût du challenge et culture du résultat \n\nModalités du poste :\n- Rémunération fixe 1897,35 € bruts mensuels + rémunération variable mensuelle déplafonnée selon l'atteinte des objectifs (package moyen 2025 : 37 K€ bruts par an)\n- Poste en 35h / semaine : 3 semaines en 9h/17h - 1 semaine en 11h/19h + un samedi par mois 10h/16h (récupération sous forme de repos)\n- 2 jours de télétravail à partir de 6 mois de présence\n- 1 mois de formation à l'embauche\n- Intéressement\n- Chèques vacances et Noël\n- Plateforme avantages\n- Déroulement des entretiens\n- Le poste est à pourvoir pour le 14 janvier 2027.\n\nVous serez invité à rencontrer le service recruteur, le 21 décembre, si vous remplissez l'une des trois conditions suivantes :\n1. Vous êtes titulaire d'un BTS Assurances ou Gestion PME-PMI\n2. Vous avez une expérience significative dans le domaine commercial\n3. Vous avez une expérience significative dans le domaine des assurances",
-        "dateCreation": "2026-12-01T14:59:40.965Z",
-        "dateActualisation": "2026-12-01T20:46:34.304Z",
-        "lieuTravail": {
-          "libelle": "76 - MONT ST AIGNAN",
-          "latitude": 49.459737,
-          "longitude": 1.079743,
-          "codePostal": "76130",
-          "commune": "76451"
-        },
-        "romeCode": "C1102",
-        "romeLibelle": "Conseiller commercial / Conseillère commerciale et relation client en assurances",
-        "appellationlibelle": "Conseiller(ère) commercial(e) en assurances",
-        "entreprise": {
-          "nom": "MAGNOLIA WEB ASSURANCES",
-          "entrepriseAdaptee": false
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois - Poste commercial ou assurances",
-        "experienceCommentaire": "Poste commercial ou assurances",
-        "formations": [
-          {
-            "codeFormation": "41036",
-            "domaineLibelle": "Assurance",
-            "niveauLibelle": "Bac+2 ou équivalents",
-            "commentaire": "BTS Assurance",
-            "exigence": "S"
-          },
-          {
-            "codeFormation": "32094",
-            "domaineLibelle": "Gestion PME PMI",
-            "niveauLibelle": "Bac+2 ou équivalents",
-            "commentaire": "BTS Gestion PME-PMI",
-            "exigence": "S"
-          }
-        ],
-        "competences": [
-          {
-            "code": "122700",
-            "libelle": "Assurances",
-            "exigence": "S"
-          },
-          {
-            "code": "121427",
-            "libelle": "Développer un portefeuille clients et prospects",
-            "exigence": "S"
-          },
-          {
-            "code": "117240",
-            "libelle": "Rassembler les justificatifs et transmettre la proposition d'assurance pour décision",
-            "exigence": "S"
-          },
-          {
-            "code": "300366",
-            "libelle": "Recueillir et analyser les besoins client",
-            "exigence": "S"
-          }
-        ],
-        "salaire": {
-          "libelle": "Mensuel de 1897.35 Euros - + variable mensuel",
-          "commentaire": "+ variable mensuel",
-          "complement1": "Intéressement / participation",
-          "complement2": "Ordinateur portable",
-          "listeComplements": [
-            {
-              "code": "10",
-              "libelle": "Intéressement / participation"
-            },
-            {
-              "code": "4",
-              "libelle": "Ordinateur portable"
-            },
-            {
-              "code": "11",
-              "libelle": "Commissions"
-            }
-          ]
-        },
-        "dureeTravailLibelle": "35H/semaine\nTravail en journée...",
-        "dureeTravailLibelleConverti": "Temps plein",
-        "alternance": false,
-        "contact": {
-          "nom": "Agence France Travail ROUEN LUCILINE",
-          "coordonnees1": "4 RUE Amédée Dormoy\nCS",
-          "coordonnees2": "76172 Rouen",
-          "coordonnees3": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217CGTB"
-        },
-        "agence": {
-          "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217CGTB"
-        },
-        "nombrePostes": 1,
-        "deplacementCode": "1",
-        "deplacementLibelle": "Jamais",
-        "qualificationCode": "6",
-        "qualificationLibelle": "Employé qualifié",
-        "codeNAF": "66.22Z",
-        "secteurActivite": "66",
-        "secteurActiviteLibelle": "Activités des agents et courtiers d'assurances",
-        "qualitesProfessionnelles": [
-          {
-            "libelle": "Avoir l'esprit d'équipe",
-            "description": "Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés."
-          },
-          {
-            "libelle": "Etre à l'écoute, faire preuve d'empathie",
-            "description": "Capacité à écouter activement, réceptionner des informations et messages, faire preuve d'ouverture d'esprit et de diplomatie."
-          },
-          {
-            "libelle": "Faire preuve de rigueur et de précision",
-            "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
-          }
-        ],
-        "trancheEffectifEtab": "20 à 49 salariés",
-        "origineOffre": {
-          "origine": "1",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217CGTB"
-        },
-        "offresManqueCandidats": false,
-        "contexteTravail": {
-          "horaires": [
-            "35H/semaine\nTravail en journée",
-            " Travail le samedi",
-            " Travail par roulement"
-          ]
-        },
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Remote",
-        "_score": 0,
-        "_is_remote": true
-      },
-      {
-        "id": "217CGFD",
-        "intitule": "Hôte-sse de caisse / Employé-e de magasin CDI St-Lyphard (H/F)",
-        "description": "Grandiflora recrute en CDI sur le poste de hôte-sse de caisse / employé-e de magasin pour sa pépinière Gicquiaud à Saint-Lyphard.\n\nGrandiflora est une entreprise pépiniériste détaillante implantée sur trois sites en Loire-Atlantique. \nNos clients nous choisissent pour la qualité de notre production et les conseils personnalisés que nous leur apportons.\n\nAu sein d'une équipe à taille humaine, vous accueillez la clientèle, enregistrer les achats et réalisez les encaissements.\nVous pouvez être amené-e à informer et orienter les clients dans le magasin et contribuez à la bonne tenue du magasin.\n\nVous aimez le contact avec la clientèle et le travail en équipe. Vous avez une bonne qualité d'écoute et appréciez la relation client.\nOn reconnaît chez vous votre dynamisme, votre réactivité et votre sens du service.\n\nVous recherchez un poste polyvalent, avec des tâches variées, où l'échange et l'esprit d'équipe sont importants ? Alors rejoignez-nous !\n\nSi vous disposez d'une expérience en caisse, celle-ci serait un plus.\n\nPoste à pourvoir dès début décembre, pour travailler du lundi au samedi, avec un jour de repos à définir. Le magasin étant fermé le midi, que vous soyez d'ouverture ou de fermeture, vous disposerez de votre pause déjeuner entre 12h30 et 14h.\n\nNous recrutons sur un CDI de 36h hebdo en moyenne, le salaire mensuel est donc supérieur au SMIC.\nNous vous proposons mutuelle, titres restaurant avec prise en charge a 60% par l'employeur.",
-        "dateCreation": "2026-12-01T14:50:23.120Z",
-        "dateActualisation": "2026-12-01T14:50:23.696Z",
-        "lieuTravail": {
-          "libelle": "44 - Saint-Lyphard",
-          "latitude": 47.397294,
-          "longitude": -2.309734,
-          "codePostal": "44410",
-          "commune": "44175"
-        },
-        "romeCode": "D1505",
-        "romeLibelle": "Hôte / Hôtesse de caisse",
-        "appellationlibelle": "Hôte / Hôtesse de caisse services clients",
-        "entreprise": {
-          "nom": "GRANDIFLORA",
-          "entrepriseAdaptee": false
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois",
-        "permis": [
-          {
-            "libelle": "B - Véhicule léger",
-            "exigence": "S"
-          }
-        ],
-        "competences": [
-          {
-            "code": "100341",
-            "libelle": "Procédures d'encaissement",
-            "exigence": "E"
-          },
-          {
-            "code": "102995",
-            "libelle": "Règles de tenue de caisse",
-            "exigence": "E"
-          },
-          {
-            "code": "300303",
-            "libelle": "Procéder à l'encaissement",
-            "exigence": "E"
-          }
-        ],
-        "salaire": {
-          "libelle": "Horaire de 12.51 Euros",
-          "complement1": "Titres restaurant / Prime de panier",
-          "complement2": "CSE",
-          "listeComplements": [
-            {
-              "code": "6",
-              "libelle": "Titres restaurant / Prime de panier"
-            },
-            {
-              "code": "9",
-              "libelle": "CSE"
-            },
-            {
-              "code": "1",
-              "libelle": "Primes"
-            },
-            {
-              "code": "7",
-              "libelle": "Complémentaire santé"
-            }
-          ]
-        },
-        "dureeTravailLibelle": "36H/semaine\nTravail en journée...",
-        "dureeTravailLibelleConverti": "Temps plein",
-        "alternance": false,
-        "contact": {},
-        "agence": {},
-        "nombrePostes": 1,
-        "deplacementCode": "1",
-        "deplacementLibelle": "Jamais",
-        "qualificationCode": "3",
-        "qualificationLibelle": "Ouvrier qualifié (P1,P2)",
-        "codeNAF": "01.30Z",
-        "secteurActivite": "01",
-        "secteurActiviteLibelle": "Reproduction de plantes",
-        "qualitesProfessionnelles": [
-          {
-            "libelle": "Etre à l'écoute, faire preuve d'empathie",
-            "description": "Capacité à écouter activement, réceptionner des informations et messages, faire preuve d'ouverture d'esprit et de diplomatie."
-          },
-          {
-            "libelle": "Avoir l'esprit d'équipe",
-            "description": "Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés."
-          },
-          {
-            "libelle": "Faire preuve de rigueur et de précision",
-            "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
-          }
-        ],
-        "trancheEffectifEtab": "50 à 99 salariés",
-        "origineOffre": {
-          "origine": "1",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217CGFD"
-        },
-        "offresManqueCandidats": false,
-        "contexteTravail": {
-          "horaires": [
-            "36H/semaine\nTravail en journée",
-            " Travail le samedi"
-          ]
-        },
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Nantes",
-        "_score": 0,
-        "_is_remote": false
-      },
-      {
-        "id": "217BVJH",
-        "intitule": "RECEPTIONNAIRE ATELIER (H/F)",
-        "description": "Dans le cadre de son développement, GBV SABATIE, réparateur multimarques et membre du réseau GROUPAUTO G-TRUCK recrute pour son site de Portêt sur Garonne un réceptionnaire atelier VUL VL H/F.\n\nVous aurez pour mission :\n- Accueillir, conseiller et accompagner nos clients professionnels\n- Rédiger les ordres de travail, établir les devis des réparations et participer aux activités de facturation \n- Planifier et coordonner le travail de l'atelier en collaboration avec le chef d'atelier et les magasiniers,\n- Assurer le suivi administratif des dossiers (factures, relations avec les assureurs et experts, carrossiers, .)\n- Effectuer les contrôles qualité et préparer la restitution des véhicules à nos clients.\n- Appliquer les procédures et process de l'entreprise\n\nProfil recherché :\n- Compétences requises: vous savez accueillir, communiquer avec clarté sur des sujets techniques, et assurer un suivi rigoureux des dossiers. \n- Atouts appréciés: une expérience en concession, en vente, en service à la clientèle, en réparation automobile ou en mécanique vous aidera à comprendre les demandes et à échanger efficacement avec les clients, l'atelier et le magasin de pièces détachées.\n\nMutuelle d'entreprise\nTickets restaurants\nRTT",
-        "dateCreation": "2026-12-01T10:43:55.422Z",
-        "dateActualisation": "2026-12-01T14:56:33.021Z",
-        "lieuTravail": {
-          "libelle": "31 - PORTET SUR GARONNE",
-          "latitude": 43.520364,
-          "longitude": 1.399666,
-          "codePostal": "31120",
-          "commune": "31433"
-        },
-        "romeCode": "I1623",
-        "romeLibelle": "Conseiller / Conseillère client après-vente des véhicules",
-        "appellationlibelle": "Réceptionnaire en atelier mécanique automobile",
-        "entreprise": {
-          "nom": "G.B.V.TRUCK",
-          "description": "GBV SABATIE, réparateur multimarques, acteur historique sur la région toulousaine, membre du réseau G-TRUCK GROUPAUTO, concessionnaire ZF, est implanté à Portet sur Garonne :un magasin de pièces détachées multimarquesun atelier poids lourds et semi remorqueun atelier VUL et VL",
-          "url": "www.sabatie.com",
-          "entrepriseAdaptee": false
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "3 Mois",
-        "competences": [
-          {
-            "code": "512775",
-            "libelle": "Accueillir le client au téléphone ou à la réception de l'atelier",
-            "exigence": "E"
-          },
-          {
-            "code": "512822",
-            "libelle": "Appliquer une démarche de satisfaction client",
-            "exigence": "S"
-          },
-          {
-            "code": "486147",
-            "libelle": "Communiquer efficacement avec les ateliers de réparation",
-            "exigence": "E"
-          },
-          {
-            "code": "513337",
-            "libelle": "Relancer les clients de l'atelier par téléphone, par mail, en face à face",
-            "exigence": "S"
-          },
-          {
-            "code": "512804",
-            "libelle": "Analyser le besoin du client de l'atelier",
-            "exigence": "S"
-          },
-          {
-            "code": "512828",
-            "libelle": "Apporter un conseil technique au client en vue de réaliser la vente de prestation additionnelle ou de prestation complémentaire",
-            "exigence": "S"
-          },
-          {
-            "code": "513020",
-            "libelle": "Etablir un devis énumérant les travaux à réaliser sur le véhicule",
-            "exigence": "S"
-          },
-          {
-            "code": "513099",
-            "libelle": "Informer le client sur les interventions techniques réalisées en adaptant son langage",
-            "exigence": "S"
-          },
-          {
-            "code": "513238",
-            "libelle": "Proposer un rendez-vous au client de l'atelier",
-            "exigence": "S"
-          },
-          {
-            "code": "513336",
-            "libelle": "Réguler le plan de charge de l'atelier en temps réel",
-            "exigence": "S"
-          },
-          {
-            "code": "489871",
-            "libelle": "Renseigner un ordre de réparation afin d'assurer la traçabilité des travaux réalisés",
-            "exigence": "S"
-          },
-          {
-            "code": "513382",
-            "libelle": "Restituer le véhicule au client",
-            "exigence": "S"
-          },
-          {
-            "code": "513410",
-            "libelle": "Suivre l'avancement des travaux de l'atelier après-vente de véhicule",
-            "exigence": "S"
-          }
-        ],
-        "salaire": {
-          "libelle": "Mensuel de 2200.0 Euros à 2800.0 Euros",
-          "complement1": "Primes",
-          "complement2": "Titres restaurant / Prime de panier",
-          "listeComplements": [
-            {
-              "code": "1",
-              "libelle": "Primes"
-            },
-            {
-              "code": "6",
-              "libelle": "Titres restaurant / Prime de panier"
-            },
-            {
-              "code": "7",
-              "libelle": "Complémentaire santé"
-            }
-          ]
-        },
-        "dureeTravailLibelle": "35H/semaine\nTravail en journée...",
-        "dureeTravailLibelleConverti": "Temps plein",
-        "alternance": false,
-        "contact": {
-          "nom": "G.B.V.TRUCK - M. VINCENT MECHE",
-          "coordonnees1": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217BVJH",
-          "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217BVJH"
-        },
-        "agence": {},
-        "nombrePostes": 1,
-        "deplacementCode": "1",
-        "deplacementLibelle": "Jamais Zone départementale",
-        "qualificationCode": "8",
-        "qualificationLibelle": "Agent de maîtrise",
-        "codeNAF": "45.31Z",
-        "secteurActivite": "45",
-        "secteurActiviteLibelle": "Commerce de gros d'équipements automobiles",
-        "qualitesProfessionnelles": [
-          {
-            "libelle": "Avoir l'esprit d'équipe",
-            "description": "Capacité à travailler et à se coordonner avec les autres au sein de l'entreprise pour réaliser les objectifs fixés."
-          },
-          {
-            "libelle": "Avoir le sens du service",
-            "description": "Capacité à identifier (voire anticiper) les besoins des usagers, clients (internes et externes) et à apporter une réponse adaptée afin de les satisfaire."
-          },
-          {
-            "libelle": "Faire preuve de rigueur et de précision",
-            "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
-          }
-        ],
-        "trancheEffectifEtab": "20 à 49 salariés",
-        "origineOffre": {
-          "origine": "1",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217BVJH"
-        },
-        "offresManqueCandidats": false,
-        "contexteTravail": {
-          "horaires": [
-            "35H/semaine\nTravail en journée",
-            " Travail en horaires fixes"
-          ]
-        },
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Toulouse",
-        "_score": 0,
-        "_is_remote": false
-      },
-      {
-        "id": "217BQDH",
-        "intitule": "Hôte (esse) service clients (H/F)",
-        "description": "Le quotidien qu'on te propose\n\nAccompagné.e et animé.e par le Responsable Service Clients et ton Manager, tu contribues à la fidélisation de nos clients grâce à un accueil convivial et à un service adapté.\n\n Proche de nos clients, tu leur proposes un service sur-mesure et de qualité (programme de fidélisation, solutions de financement, SAV, livraison...)\nTu assures un passage en caisse fluide et fiable dans le respect des procédures\nLa sécurité est notre priorité que ce soit auprès de nos clients ou de l'ensemble de nos équipes. Tu veilles donc à son application au quotidien.\nCe que l'on apprécie chez toi\n\nTon sens de l'écoute et de la relation clients\nTon esprit de service\nTon envie de construire des réussites en équipe\nTa capacité d'adaptation\nTa rigueur et ta fiabilité.\nTon appétence pour le digital.\nPourquoi nous rejoindre ?\n\nEn plus d'une ambiance de travail conviviale au sein d'une équipe engagée et en proximité, nous te proposons :\n\nUne rémunération entre 1900 et 2180 Euros bruts sur 13 mois, selon expérience. Tu peux également bénéficier d'un variable collectif trimestriel, une participation aux bénéfices, un plan d'épargne d'entreprise, carte restaurant.\nD'autres avantages : Mutuelle, téléphone professionnel double sim, programme de fidélité collaborateur groupe ADEO.\nDes horaires modulables : matin, après midi, journée.\nUn parcours d'intégration adapté de 3 à 8 semaines.\nUne formation continue tout au long de notre aventure commune.\nDes perspectives d'évolution vers un poste de Responsable Service Clients ou au commerce.",
-        "dateCreation": "2026-12-01T08:58:39.515Z",
-        "dateActualisation": "2026-12-01T08:58:39.515Z",
-        "lieuTravail": {
-          "libelle": "44 - ST NAZAIRE",
-          "latitude": 47.261872,
-          "longitude": -2.255306,
-          "codePostal": "44600",
-          "commune": "44184"
-        },
-        "romeCode": "M1601",
-        "romeLibelle": "Chargé / Chargée d'accueil",
-        "appellationlibelle": "Hôte / Hôtesse",
-        "entreprise": {
-          "nom": "TECNOMAT",
-          "entrepriseAdaptee": false
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "6 Mois",
-        "competences": [
-          {
-            "code": "300361",
-            "libelle": "Accueillir, orienter, renseigner un public",
-            "exigence": "S"
-          },
-          {
-            "code": "300363",
-            "libelle": "Identifier, traiter une demande client",
-            "exigence": "S"
-          }
-        ],
-        "salaire": {
-          "libelle": "Mensuel de 1900.0 Euros - 13e mois",
-          "commentaire": "13e mois",
-          "complement1": "Primes",
-          "complement2": "Indemnité transports",
-          "listeComplements": [
-            {
-              "code": "1",
-              "libelle": "Primes"
-            },
-            {
-              "code": "14",
-              "libelle": "Indemnité transports"
-            },
-            {
-              "code": "3",
-              "libelle": "Téléphone mobile"
-            },
-            {
-              "code": "6",
-              "libelle": "Titres restaurant / Prime de panier"
-            },
-            {
-              "code": "7",
-              "libelle": "Complémentaire santé"
-            }
-          ]
-        },
-        "dureeTravailLibelle": "35H/semaine\nTravail en journée...",
-        "dureeTravailLibelleConverti": "Temps plein",
-        "alternance": false,
-        "contact": {
-          "nom": "Agence France Travail ST NAZAIRE",
-          "coordonnees1": "10 BOULEVARD DE L UNIVERSITE",
-          "coordonnees2": "44600 Saint-Nazaire",
-          "coordonnees3": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217BQDH"
-        },
-        "agence": {
-          "courriel": "Pour postuler, utiliser le lien suivant : https://candidat.francetravail.fr/offres/recherche/detail/217BQDH"
-        },
-        "nombrePostes": 1,
-        "deplacementCode": "1",
-        "deplacementLibelle": "Jamais",
-        "qualificationCode": "6",
-        "qualificationLibelle": "Employé qualifié",
-        "codeNAF": "47.52B",
-        "secteurActivite": "47",
-        "secteurActiviteLibelle": "'Commerce de détail de quincaillerie, peintures et verres en grandes surfaces (400 m² et plus)');",
-        "qualitesProfessionnelles": [
-          {
-            "libelle": "Etre à l'écoute, faire preuve d'empathie",
-            "description": "Capacité à écouter activement, réceptionner des informations et messages, faire preuve d'ouverture d'esprit et de diplomatie."
-          },
-          {
-            "libelle": "Organiser son travail selon les priorités et les objectifs",
-            "description": "Capacité à planifier, prioriser, anticiper des actions, en tenant compte des moyens, des ressources, des objectifs et du calendrier pour les réaliser."
-          },
-          {
-            "libelle": "Faire preuve de rigueur et de précision",
-            "description": "Capacité à réaliser des tâches en suivant avec exactitude les règles, les procédures, les instructions qui ont été fournies, sans réaliser d'erreur et à transmettre clairement des informations. Se montrer ponctuel et respectueux des règles de savoir-vivre usuelles."
-          }
-        ],
-        "trancheEffectifEtab": "20 à 49 salariés",
-        "origineOffre": {
-          "origine": "1",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/217BQDH"
-        },
-        "offresManqueCandidats": false,
-        "contexteTravail": {
-          "horaires": [
-            "35H/semaine\nTravail en journée",
-            " Travail les week-ends et jours fériés",
-            " Horaires annuels",
-            " Travail le samedi",
-            " Travail par roulement"
-          ],
-          "conditionsExercice": [
-            "En contact avec du public",
-            "Port de tenue professionnelle ou d'uniforme"
-          ]
-        },
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Nantes",
-        "_score": 0,
-        "_is_remote": false
-      },
-      {
-        "id": "9346673",
-        "intitule": "Responsable de Clients CHD Impulse Pays de La Loire - Vendée (f/h) (H/F)",
-        "description": "RESPONSABILITÉS : \n\nDans un marché CHD en pleine dynamique, où le circuit Impulse (boulangeries, proximité, stations-service, tabacs-presse, ambulants...) continue de croître, nous renforçons notre force de vente avec un Responsable de Clients CHD Impulse dédié(e) au développement des ventes en consommation nomade.\nSous l'autorité de notre Directeur de Zone Impulse, vous assurez le développement des ventes de nos marques sur le circuit Impulse en volume et en valeur, grâce aux actions de négociation, de revente et de veille concurrentielle.\nVous intervenez auprès des grossistes entrepositaires et auprès d'établissements cibles afin de dynamiser les ventes de nos produits sur le réseau Impulse (Boulangeries / stations-services, Snacking etc...) par une présence terrain accrue.\nVous garantissez la mise en place de nos produits et le déploiement des opérations promotionnelles.\n\n  Localisation :   Secteur : Départements 18/36/37/41/44/49/79/85/86\n                            Lieu d'habitation : Nantes et sa périphérie (44)\n\n\nRémunération & environnement de travail :\nNous vous proposons un salaire motivant, un environnement de travail bienveillant et épanouissant et beaucoup d'autres avantages.\nSalaire fixe sur 13 mois, prime d'objectifs, prise en charge de vos frais de vie, voiture de fonction 5 places qualitative, prime vacances, mutuelle de qualité, CP et 15 RTT permettant de maintenir efficacité commerciale et équilibre entre vie professionnelle et vie personnelle.\nIntégrer Eckes-Granini France, c'est aussi la garantie pour vous de développer vos compétences et votre développement personnel en devenant un véritable expert dans votre métier.\n Pour réussir cela, nous nous appuyons sur :\n-        Un Parcours d'Intégration complet et formateur\n-        Un manager de proximité qui vous coachera de manière collective et individuelle\n \nEckes-Granini France (EGF) est une entreprise innovante et dynamique qui se base sur la Qualité de ses produits, sur le Développement de ses femmes et de ses hommes et sur l'Authenticité de ses valeurs. Cultivez « l'esprit EGF  » !\n\nPROFIL RECHERCHÉ : \n\nDe formation supérieure (Bac+2 minimum) en Commerce, vous justifiez impérativement d'une expérience significative dans la vente de produits sur le réseau CHD et plus précisément en Impulse.\nVous souhaitez relever un nouveau challenge et conforter vos compétences au contact de clients exigeants et au sein d'une équipe dynamique.\nVous êtes reconnu pour votre enthousiasme, votre conviction, votre sens du résultat et de la réussite collective.",
-        "dateCreation": "2026-12-01T03:31:39.356Z",
-        "dateActualisation": "2026-12-01T03:31:39.356Z",
-        "lieuTravail": {
-          "libelle": "44 - Nantes",
-          "codePostal": "44000",
-          "commune": "44109"
-        },
-        "romeCode": "D1407",
-        "romeLibelle": "Technico-commercial / Technico-commerciale",
-        "appellationlibelle": "Technico-commercial / Technico-commerciale",
-        "entreprise": {
-          "nom": "Eckes-Granini France SNC"
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 38000.0 Euros à 42000.0 Euros"
-        },
-        "dureeTravailLibelle": "35H/semaine\nTravail en journée",
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "qualificationCode": "8",
-        "qualificationLibelle": "Agent de maîtrise",
-        "codeNAF": "46.38B",
-        "secteurActivite": "46",
-        "secteurActiviteLibelle": "Commerce de gros (commerce interentreprises) alimentaire spécialisé divers",
-        "trancheEffectifEtab": "250 à 499 salariés",
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9346673",
-          "partenaires": [
-            {
-              "nom": "BEETWEEN",
-              "url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/0ryb3l4s1k8/responsable-de-clients-chd-impulse-pays-de-la-loire-vendee-f-h",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/beetween80.png"
-            }
-          ]
-        },
-        "contexteTravail": {
-          "horaires": [
-            "35H/semaine\nTravail en journée"
-          ]
-        },
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Chargé de clientèle",
-        "_ville_recherchee": "Nantes",
-        "_score": 0,
-        "_is_remote": false
-      },
-      {
-        "id": "9346594",
-        "intitule": "Ingénieur commercial - Infrastructure IT H/F",
-        "description": "RESPONSABILITÉS : \n\nVos missions\nRattaché au Directeur régional, vous avez en charge le développement et de la fidélisation d'un portefeuille de clients ETI.\n - Développer un territoire avec la prospection de nouveaux comptes\n - La fidélisation de notre clientèle via un portefeuille clients\n - Commercialisation de services innovants axés sur les enjeux de cyber résilience, sur les environnements d' infrastructures IT, et d'hébergement de solutions Cloud.\n - Identification et analyse des enjeux IT et SSI de vos clients, élaboration des solutions et des prestations associées présentes dans le portefeuille de nos solutions.\n - Gérer le processus de vente en utilisant toutes les ressources disponibles pour gérer vos comptes\n - Analyser les besoins et enjeux de nos clients et proposer les solutions adaptées Heliaq\n - Travailler en équipe avec les Consultants Avant-vente.\n\nPROFIL RECHERCHÉ : \n\nVotre profil :\nVous possédez une expérience de 5 ans minimum dans la vente BtoB de solutions Infrastructures IT et/ou service IT.\nVous disposez d'une bonne connaissance du tissu économique de la région.\nVous maîtrisez les fondamentaux : prospection, négociation, fidélisation. Votre sens du service, votre réactivité et vos qualités relationnelles sont vos meilleurs atouts !\n\nAutres informations :\n - Salaire selon expérience : package de 55.000 à 75.000€\n - Véhicule, carte carburant et péages\n - Tickets restaurant : 8€ avec 60% de prise en charge par l'employeur\n - Durée du travail : 36H30 avec 9,5 jours de RTT\n - Accord télétravail\n - Mutuelle et prévoyance\n - Prime de Participation\n - Avantages CSE\n\nDans le cadre de notre engagement dans la lutte contre toute forme de discrimination dans l'emploi, nous ne recrutons que des compétences et des aptitudes professionnelles. Le savoir être, la capacité à représenter notre entreprise et nos valeurs sont importants pour nous. Nous participons également chaque jour à promouvoir la diversité et agissons pour l'égalité professionnelle entre les hommes et les femmes, les jeunes, les seniors, les personnes en situation de handicap...",
-        "dateCreation": "2026-12-01T03:31:36.184Z",
-        "dateActualisation": "2026-12-01T03:31:36.184Z",
-        "lieuTravail": {
-          "libelle": "45 - Orléans",
-          "codePostal": "45000",
-          "commune": "45234"
-        },
-        "romeCode": "D1420",
-        "romeLibelle": "Cadre Technico-commercial / Cadre Technico-commerciale",
-        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale",
-        "entreprise": {
-          "nom": "Heliaq"
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 55000.0 Euros à 75000.0 Euros"
-        },
-        "dureeTravailLibelle": "37H/semaine\nTravail en journée",
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "qualificationCode": "9",
-        "qualificationLibelle": "Cadre",
-        "codeNAF": "46.51Z",
-        "secteurActivite": "46",
-        "secteurActiviteLibelle": "Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques périphériques et de logiciels",
-        "trancheEffectifEtab": "20 à 49 salariés",
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9346594",
-          "partenaires": [
-            {
-              "nom": "BEETWEEN",
-              "url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/ah5ex3llnn8/ingenieur-commercial-infrastructure-it-h-f",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/beetween80.png"
-            }
-          ]
-        },
-        "contexteTravail": {
-          "horaires": [
-            "37H/semaine\nTravail en journée"
-          ]
-        },
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
-        "_ville_recherchee": "Remote",
-        "_score": 0,
-        "_is_remote": true
-      },
-      {
-        "id": "9341002",
-        "intitule": "Ingénieur commercial / Ingénieure commerciale (H/F)",
-        "description": "LES MISSIONS :\n        \nNous recherchons un Business Developer pour couvrir le quart sud-ouest de la France. Votre mission consistera à animer et développer un portefeuille existant d'une centaine de clients actifs, tout en identifiant de nouvelles opportunités commerciales.\n\nVos principales responsabilités incluront :\n\n- La gestion autonome dun secteur géographique étendu, avec un rythme de 8 rendez-vous terrain par semaine.\n\n- Le développement du chiffre daffaires via des actions de cross-sell et up-sell auprès des clients existants (80 % de votre activité).\n\n- La prospection ciblée de nouveaux partenaires (20 % de votre activité), en collaboration avec un commercial sédentaire pour la gestion des devis.\n\n- Lanimation de formations auprès des équipes clients sur nos gammes de produits.\n\nCe poste est en home office, avec des déplacements et découchés réguliers à prévoir sur votre zone géographique.\n\nLa zone à couvrir est de 23 départements, de Poitiers à Montpellier.\n        \n        \nLE PROFIL RECHERCHÉ :\n        \nNous recherchons un professionnel expérimenté, doté dune réelle appétence pour lunivers IT et la vente indirecte.\n\nVoici les compétences et qualités attendues :\n\n- Une expérience terrain confirmée en vente B2B, idéalement dans le secteur de la technologie ou des services IT.\n\n- Une capacité à gérer un secteur géographique étendu avec autonomie et rigueur, tout en priorisant vos actions.\n\n- Une sensibilité marquée pour la vente indirecte (channel) et lanimation de réseaux de partenaires.\n\n- Un tempérament méthodique, capable de travailler en binôme avec un commercial sédentaire et de respecter un cadre structuré.\n\n- Une expérience en cross-sell et up-sell, avec une approche orientée résultats.\n        \n        \nLES AVANTAGES :\n        \nRejoindre notre équipe, cest intégrer une entreprise où lhumain et linnovation sont au cœur de notre ADN. Voici ce que nous vous offrons :\n\n- Un package attractif : composé d'une rémunération fixe et d'un variable déplafonné.\n\n- Des avantages concrets : véhicule de fonction, participation, remboursement des frais déjeuner, tickets restaurant...\n\n- Un environnement stimulant : des perspectives dévolution interne, un esprit déquipe collaboratif et un modèle dentreprise unique sur le marché.\n\n- Une autonomie totale : la liberté de gérer votre secteur comme un véritable entrepreneur.\n        \nPOURQUOI POSTULER AVEC UPTOO ?\n1. +700 postes de commerciaux en quelques clics,\n2. Réponse sous 48h,\n3. RDV sous 7 jours,\nLe reste, c'est vous !\n\n    ",
-        "dateCreation": "2026-12-01T00:00:49.518Z",
-        "dateActualisation": "2026-12-02T00:00:48.945Z",
-        "lieuTravail": {
-          "libelle": "31 - Toulouse",
-          "codePostal": "31000",
-          "commune": "31555"
-        },
-        "romeCode": "D1420",
-        "romeLibelle": "Cadre Technico-commercial / Cadre Technico-commerciale",
-        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale",
-        "entreprise": {
-          "nom": "UPTOO\n        "
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 50000.0 Euros à 55000.0 Euros"
-        },
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9341002",
-          "partenaires": [
-            {
-              "nom": "UPTOO",
-              "url": "https://uptoo.fr/emploi/postuler/50426/start?utm_source=poleemploi&utm_medium=affiliate&utm_campaign=plan-media",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/uptoo80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
-        "_ville_recherchee": "Toulouse",
-        "_score": 0,
-        "_is_remote": false
-      },
-      {
-        "id": "9340998",
-        "intitule": "Ingénieur commercial / Ingénieure commerciale (H/F)",
-        "description": "LES MISSIONS :\n        \nNous recherchons un Business Developer France pour accélérer le développement de notre activité sur le marché français, avec un focus particulier sur les Hauts-de-France. Ce poste clé vise à structurer et renforcer notre démarche commerciale afin dexploiter pleinement le potentiel de croissance du marché français.\n\nVos missions principales :\n\n * Prospecter et développer un portefeuille clients, en ciblant les gestionnaires de réseaux, les installateurs électriques, les industriels et les bureaux détudes.\n * Identifier et convertir des opportunités commerciales liées aux projets délectrification, de raccordement et de transition énergétique.\n * Conseiller les clients sur nos solutions techniques, préparer et défendre les offres commerciales, et mener les négociations jusquà la signature.\n * Assurer un suivi rigoureux des projets, de la prospection à la livraison, en collaboration avec nos équipes techniques et logistiques.\n\nVous travaillerez en autonomie totale, avec une liberté dorganisation pour structurer votre activité et atteindre vos objectifs.\n        \n        \nLE PROFIL RECHERCHÉ :\n        \nVous avez une expérience réussie en vente B2B, idéalement dans les secteurs de l'énergie, de l'électricité, des infrastructures ou de la construction. Votre formation, de niveau Bac +3 à Bac +5, allie compétences commerciales et techniques, avec une appétence pour les enjeux liés à lélectrification et aux réseaux haute tension.\n\nVos atouts pour réussir :\n\n * Une forte capacité de prospection et un esprit \"chasseur\", pour développer un marché encore peu structuré.\n * Une autonomie à toute épreuve et un tempérament entrepreneurial, pour prendre des initiatives et construire votre stratégie commerciale.\n * Une rigueur sans faille dans le suivi des opportunités et une curiosité technique pour monter rapidement en compétence sur nos solutions.\n * Une mobilité régulière avec des déplacements fréquents chez les clients, avec un focus sur les Haut-de-France.\n        \n        \nLES AVANTAGES :\n        \nRejoindre notre entreprise, cest intégrer une structure familiale stable, avec une vision long terme et une culture dentreprise basée sur le respect et linnovation. Cest aussi lopportunité de participer à un projet ambitieux : développer un marché en forte croissance et devenir un acteur clé de la transition énergétique en France.\n\nLes avantages à la clé :\n\n * Une rémunération attractive : un package global visé entre 55 K et 65 K/an.\n * Un véhicule de fonction électrique à usage privé, une carte essence/électricité, et des outils de travail performants (PC portable, téléphone, télépéage).\n * Une organisation flexible : 100 % télétravail et une autonomie totale dans la gestion de votre activité.\n * Des perspectives dévolution claires, dans une entreprise où votre impact sera visible et valorisé.\n\nSi vous êtes un commercial ambitieux, passionné par les défis techniques et commerciaux, et que vous souhaitez donner un nouvel élan à votre carrière, ce poste est fait pour vous !\n        \nPOURQUOI POSTULER AVEC UPTOO ?\n1. +700 postes de commerciaux en quelques clics,\n2. Réponse sous 48h,\n3. RDV sous 7 jours,\nLe reste, c'est vous !\n\n    ",
-        "dateCreation": "2026-12-01T00:00:47.960Z",
-        "dateActualisation": "2026-12-02T00:00:47.112Z",
-        "lieuTravail": {
-          "libelle": "59 - Lille",
-          "codePostal": "59000",
-          "commune": "59350"
-        },
-        "romeCode": "D1420",
-        "romeLibelle": "Cadre Technico-commercial / Cadre Technico-commerciale",
-        "appellationlibelle": "Ingénieur commercial / Ingénieure commerciale",
-        "entreprise": {
-          "nom": "UPTOO\n        "
-        },
-        "typeContrat": "CDI",
-        "typeContratLibelle": "CDI",
-        "natureContrat": "Contrat travail",
-        "experienceExige": "E",
-        "experienceLibelle": "Expérience exigée",
-        "salaire": {
-          "libelle": "Annuel de 55000.0 Euros à 65000.0 Euros"
-        },
-        "alternance": false,
-        "contact": {},
-        "nombrePostes": 1,
-        "origineOffre": {
-          "origine": "2",
-          "urlOrigine": "https://candidat.francetravail.fr/offres/recherche/detail/9340998",
-          "partenaires": [
-            {
-              "nom": "UPTOO",
-              "url": "https://uptoo.fr/emploi/postuler/50168/start?utm_source=poleemploi&utm_medium=affiliate&utm_campaign=plan-media",
-              "logo": "https://www.francetravail.fr/logos/img/partenaires/uptoo80.png"
-            }
-          ]
-        },
-        "contexteTravail": {},
-        "entrepriseAdaptee": false,
-        "employeurHandiEngage": false,
-        "_recherche": "Account Manager",
-        "_ville_recherchee": "Remote",
-        "_score": 0,
-        "_is_remote": true
       }
     ]
   }
